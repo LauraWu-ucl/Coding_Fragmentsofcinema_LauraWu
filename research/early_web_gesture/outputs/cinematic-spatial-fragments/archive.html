@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cinematic Spatial Fragments</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/"}}</script>
+</head>
+<body>
+<main id="viewport" aria-label="3D cinematic collage"></main>
+<header><p class="eyebrow">EXPERIMENTAL SPATIAL STUDY — 001</p><h1>Cinematic<br><em>Spatial Fragments</em></h1><p class="subtitle">Five sections. Twenty-five cinematic fragments.</p></header>
+<aside><span class="dot"></span> <span id="tracking">MOUSE STUDY</span> <span class="divider">/</span> <span id="count">LOADING</span></aside>
+<section id="camera-panel" hidden><div class="camera-image"><video id="webcam" autoplay muted playsinline></video><canvas id="landmarks" width="640" height="480"></canvas></div><p id="hand-status" role="status">Bring your hands into view</p></section>
+<a href="fragment-editor.html" style="position:absolute;left:40px;top:240px;color:#bbce9c;font-size:12px">Open Fragment Studio →</a><section class="tools" aria-label="Spatial controls"><select id="layout" aria-label="Spatial layout"><option value="sections">Layout: Layered Sections</option><option value="cloud">Layout: Fragment Cloud</option></select><button id="camera-toggle">Enable camera</button><select id="gesture-mode" aria-label="Gesture mode"><option value="rotate">Gesture: Rotate</option><option value="move">Gesture: Move</option></select><button id="reset">Reset view ↺</button><label><input type="checkbox" id="grid" checked> Spatial grid</label></section>
+<footer><div><span class="eyebrow">NAVIGATION</span><p>Mouse: Drag to orbit · Scroll to zoom · Shift + drag to pan<br>Hands: Pinch and move to rotate / move · Pinch with both hands and spread / bring together to scale</p></div><span class="edition">FRAGMENTS / VOL. 01</span></footer>
+<p id="status" role="status">Loading Three.js and local frames…</p>
+<script>window.addEventListener('error',()=>{document.getElementById('status').textContent='Loading error. Please share a screenshot for help.'});setTimeout(()=>{const s=document.getElementById('status');if(s.textContent==='Loading Three.js and local frames…')s.textContent='Still loading. Check your connection; Three.js requires internet access on first load.';},15000);</script>
+<script type="module" src="app.js"></script>
+</body></html>

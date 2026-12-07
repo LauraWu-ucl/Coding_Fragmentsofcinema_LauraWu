@@ -1,0 +1,12 @@
+{
+  "status": "8896 approved protected benchmark; reuse read-only; do not modify",
+  "8896": {
+    "layout.mjs": "c3c9e994912b872a2eb2857d349d4a4c8844702cf3065ad526dee5bdba05df76",
+    "server.py": "e2cfefb1d06ce28b99024bc621d94b09a0b138828fbe246ca7048d314bac78f6",
+    "index.html": "4cf4a40528b341b272d148e843df88dc8de6d19db1dfcc48cf03f863f9903d11",
+    "controller.mjs": "b041193cb4d29b621d2d9017b7dc3976758e47909fcb2657410eafe49089171a",
+    "style.css": "949541548d9b9625ddf9ea531db25f24831be8a2aac5ccf5df736bc37a8f5170",
+    "check_gameplay.mjs": "5bb4fc0569e7d89ef130a4cde41e8a62f7b1252c92976e774b00401994442c6f",
+    "app.js": "51727ca18d33203a80978092841fc714179624383e5ea6f6b74ee6ef0d244665"
+  }
+}

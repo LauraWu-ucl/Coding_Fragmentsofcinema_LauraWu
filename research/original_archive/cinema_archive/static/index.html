@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An independent, searchable film-frame archive for Fragments of Cinema.">
+  <title>Fragments of Cinema — The Archive</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <!-- 页头与档案导航独立于原有 Gradio 应用。 -->
+  <header class="masthead">
+    <a href="/" class="brand" aria-label="Fragments of Cinema home"><span class="brand-mark" aria-hidden="true">f<span>c</span></span><span>FRAGMENTS<br>OF CINEMA</span></a>
+    <nav aria-label="Archive views"><button id="archive-view" class="nav-button active" aria-pressed="true">The archive <span class="dot"></span></button><button id="selection-view" class="nav-button" aria-pressed="false">My selection <span id="nav-selected">0</span></button></nav>
+    <div class="edition">A CINEMATIC RESEARCH COLLECTION<span>INDEX NO. 001 / 2026</span></div>
+  </header>
+  <section class="introduction">
+    <div><div class="eyebrow"><span class="tiny-cross">+</span> OBSERVE · COLLECT · RECOMPOSE</div><h1>Fragments of <em>Cinema.</em></h1></div>
+    <div class="intro-copy"><p>A film begins again in its fragments.<br> Explore places, traces and connections<br> across a growing cinema archive.</p><a href="#collection">Explore the collection <span aria-hidden="true">↘</span></a></div>
+  </section>
+  <div class="collection-layout" id="collection">
+    <!-- 同一类别使用 OR，不同类别使用 AND；计数由服务端统一计算。 -->
+    <aside class="filters" aria-label="Archive filters">
+      <div class="filter-heading"><h2>Refine the archive</h2><button id="reset-filters" class="text-button">Reset</button><button id="close-filters" class="text-button">Done</button></div>
+      <p class="filter-help">Combine filters to find a connection.</p>
+      <div id="facet-groups"></div>
+      <div class="filter-foot"><span class="status-dot"></span> READ-ONLY COLLECTION<p>Place tags reflect provider queries.<br>Unknown labels stay unknown.</p></div>
+    </aside>
+    <main id="main-content">
+      <div class="search-row"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg><input id="search" type="search" placeholder="Search films, places, keywords…" aria-label="Search archive" autocomplete="off"><span class="key-hint" aria-hidden="true">/</span></label><button id="mobile-filter" class="secondary">Filters <span id="filter-count">0</span></button></div>
+      <div id="active-filters" class="active-filters" aria-label="Active filters"></div>
+      <div class="results-toolbar"><div><h2><span id="result-count">—</span> <span class="count-label">frames</span></h2><p id="result-summary" role="status" aria-live="polite">Opening the archive…</p></div><div class="view-controls"><label>Sort by <select id="sort" aria-label="Sort archive"><option value="title">Film title A–Z</option><option value="source">Source order</option><option value="place">Place</option></select></label><button id="density" class="icon-button" aria-label="Use compact grid" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 2h5v5H2zm11 0h5v5h-5zM2 13h5v5H2zm11 0h5v5h-5z"></path></svg></button></div></div>
+      <div class="availability"><span class="outline-square" aria-hidden="true"></span><span id="availability-text">Checking media availability…</span><button id="about-button" class="text-button">About this index ↗</button></div>
+      <div class="page-actions"><span id="range-label">—</span><button id="select-page" class="text-button" disabled>Select this page <span aria-hidden="true">+</span></button></div>
+      <div id="error" class="error" role="alert" hidden></div>
+      <div id="grid" class="archive-grid" aria-label="Film frames" aria-busy="true"></div>
+      <div id="empty" class="empty-state" hidden><span aria-hidden="true">∅</span><h3>No fragments found.</h3><p>Try fewer filters or a different film title.<br>Unlabelled frames do not match known object or face tags.</p><button id="empty-reset" class="secondary">Clear all filters</button></div>
+      <div class="pagination"><label>Frames per page <select id="page-size" aria-label="Frames per page"><option>24</option><option>48</option><option>96</option></select></label><div id="page-buttons" aria-label="Archive pagination"></div></div>
+      <footer class="archive-footer"><span>FRAGMENTS OF CINEMA</span><span id="archive-stats">400 frame references · 291 films</span><span>Every fragment carries its source.</span></footer>
+    </main>
+  </div>
+  <!-- 选择栏固定在视口底部，浏览、筛选和刷新不会丢失选择顺序。 -->
+  <section id="selection-tray" class="selection-tray" aria-label="Persistent selection tray"><button id="tray-open" class="tray-heading"><span class="tray-number" id="tray-count">00</span><span>Your selection<small id="tray-hint">Collect frames for your next montage</small></span></button><div id="tray-items" class="tray-items"></div><button id="clear-selection" class="text-button" disabled>Clear</button><button id="export" class="primary" disabled>Export selection <span aria-hidden="true">↗</span></button></section>
+  <!-- 原生对话框提供焦点限制、Escape 关闭及窄屏详情展示。 -->
+  <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title"><div class="dialog-top"><span>FRAME DOSSIER</span><button id="close-detail" class="icon-button" aria-label="Close scene details">✕</button></div><div id="detail-content"></div></dialog>
+  <dialog id="about-dialog" class="about-dialog" aria-labelledby="about-title"><div class="dialog-top"><span>COLLECTION NOTES</span><button id="close-about" class="icon-button" aria-label="Close index information">✕</button></div><h2 id="about-title">An archive of references.</h2><p>This collection reads the existing 400-frame Panoramas of Cinema metadata index. Each card represents a candidate frame; independent scene boundaries and timestamps have not been supplied.</p><p>Place tags come from provider query results, with no visual confirmation. Object, people and face labels are unrecorded. “Unknown” does not mean that an object or person is absent.</p><p>Images appear only when an exact local asset is mapped. Video previews require an explicitly permitted playable source. Source links are provided for missing media.</p><p>Your ordered selection is saved in this browser. JSON exports preserve stable record IDs, unknown scene IDs, full original metadata, filter context and the source index fingerprint.</p><dl id="index-facts"></dl></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

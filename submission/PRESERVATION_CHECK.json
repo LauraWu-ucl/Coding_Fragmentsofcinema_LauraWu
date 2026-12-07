@@ -1,0 +1,10 @@
+{
+  "production_source_files_read_only_verified": 215,
+  "changed_original_files": [],
+  "frozen_checkpoint_source_mismatches": [],
+  "final_checkpoint_present": true,
+  "services_touched": false,
+  "models_or_assets_downloaded": false,
+  "repository_remote": "",
+  "note": "Original source hashes checked; project data was not accessed for mutation or execution."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "APPROVED_FOR_PUBLIC_SUBMISSION",
+  "author": "Di Wu (Laura Wu)",
+  "destination": "https://github.com/LauraWu-ucl/Coding_Fragmentsofcinema_LauraWu",
+  "visibility": "public",
+  "publication_authorization": "Explicit author approval to license owned original code AGPL-3.0 and commit/push",
+  "unresolved": [],
+  "required_action": null,
+  "source_evidence": [
+    {
+      "url": "https://www.ultralytics.com/license",
+      "finding": "Publisher lists university coursework under its AGPL-3.0 open-source option; original code licence must be resolved before public push."
+    },
+    {
+      "path": "third_party/licenses/ultralytics/LICENSE",
+      "finding": "Installed distribution licence text retained"
+    }
+  ],
+  "excluded_from_publication": [
+    "Film/character/architecture images and pixel derivatives",
+    "Model weights, cached embeddings and virtual environments",
+    "Private project state, user conversations, NPC/character assets",
+    "Tutor workshop notebooks without established redistribution permission"
+  ],
+  "original_code_license": "AGPL-3.0-only"
+}

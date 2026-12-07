@@ -1,0 +1,62 @@
+{
+  "author": "Di Wu (Laura Wu)",
+  "scope": "submission copy only",
+  "documentation_changes": [
+    {
+      "path": "research/original_development/Fragments_of_Cinema_Playable/README.md",
+      "kind": "remove incorrect affiliation",
+      "before_sha256": "f8d5373b4cffc63e65e8fe66a0d5abbb6048c51a25b2ee3b2689c5b2ade6d89e",
+      "after_sha256": "89fcdef78bb455bc9b08096081f24ed3d2684cc475544c92f0fb2059d046c7ae"
+    },
+    {
+      "path": "research/work_versions/Fragments_of_Cinema/README.md",
+      "kind": "remove incorrect affiliation",
+      "before_sha256": "9abd2fef151e94faac1885c7b00f9cbb70fa6067c800cf04187dcaec4e8e6064",
+      "after_sha256": "c3d3787f351c16bd7c16399aef7513f2780472ba0810cbf8504162af2e26acb1"
+    },
+    {
+      "path": "research/work_versions/Fragments_of_Cinema_UI_7872/README.md",
+      "kind": "remove incorrect affiliation",
+      "before_sha256": "9abd2fef151e94faac1885c7b00f9cbb70fa6067c800cf04187dcaec4e8e6064",
+      "after_sha256": "c3d3787f351c16bd7c16399aef7513f2780472ba0810cbf8504162af2e26acb1"
+    },
+    {
+      "path": "research/work_versions/Fragments_of_Cinema_Pixel_7873/README.md",
+      "kind": "remove incorrect affiliation",
+      "before_sha256": "9abd2fef151e94faac1885c7b00f9cbb70fa6067c800cf04187dcaec4e8e6064",
+      "after_sha256": "c3d3787f351c16bd7c16399aef7513f2780472ba0810cbf8504162af2e26acb1"
+    },
+    {
+      "path": "research/work_versions/Fragments_of_Cinema_Pixel_7874/README.md",
+      "kind": "remove incorrect affiliation",
+      "before_sha256": "9abd2fef151e94faac1885c7b00f9cbb70fa6067c800cf04187dcaec4e8e6064",
+      "after_sha256": "c3d3787f351c16bd7c16399aef7513f2780472ba0810cbf8504162af2e26acb1"
+    },
+    {
+      "path": "research/work_versions/Fragments_of_Cinema/07_Class_Presentation/Fragments_of_Cinema_Class_Datasets/README.md",
+      "kind": "remove incorrect affiliation",
+      "before_sha256": "e0860fcf19b29ed25c2e6ea88526d9c5934c2a320b785a6966802bb390d2a763",
+      "after_sha256": "fbb560ea7dfb4a760af077f072fd067ab4d97c7bf2fb3eb64382f2f72f7d8780"
+    },
+    {
+      "path": "research/work_versions/Fragments_of_Cinema_UI_7872/07_Class_Presentation/Fragments_of_Cinema_Class_Datasets/README.md",
+      "kind": "remove incorrect affiliation",
+      "before_sha256": "e0860fcf19b29ed25c2e6ea88526d9c5934c2a320b785a6966802bb390d2a763",
+      "after_sha256": "fbb560ea7dfb4a760af077f072fd067ab4d97c7bf2fb3eb64382f2f72f7d8780"
+    },
+    {
+      "path": "research/work_versions/Fragments_of_Cinema_Pixel_7873/07_Class_Presentation/Fragments_of_Cinema_Class_Datasets/README.md",
+      "kind": "remove incorrect affiliation",
+      "before_sha256": "e0860fcf19b29ed25c2e6ea88526d9c5934c2a320b785a6966802bb390d2a763",
+      "after_sha256": "fbb560ea7dfb4a760af077f072fd067ab4d97c7bf2fb3eb64382f2f72f7d8780"
+    },
+    {
+      "path": "research/work_versions/Fragments_of_Cinema_Pixel_7874/07_Class_Presentation/Fragments_of_Cinema_Class_Datasets/README.md",
+      "kind": "remove incorrect affiliation",
+      "before_sha256": "e0860fcf19b29ed25c2e6ea88526d9c5934c2a320b785a6966802bb390d2a763",
+      "after_sha256": "fbb560ea7dfb4a760af077f072fd067ab4d97c7bf2fb3eb64382f2f72f7d8780"
+    }
+  ],
+  "ai_assistance": "Codex/ChatGPT",
+  "original_production_modified": false
+}

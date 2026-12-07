@@ -1,0 +1,405 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:fragments-of-cinema:montage:1.1",
+  "title": "Editable cinematic montage layout",
+  "description": "支持既有片段和未分割档案图片的引用式编辑文档；原始图片与派生掩膜保存在本机。",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "title",
+    "canvas",
+    "render",
+    "coordinate_system",
+    "generation",
+    "fragments",
+    "connections",
+    "connectivity_policy",
+    "authored"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "fragments-of-cinema.montage/1.1"
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "canvas": {
+      "type": "object",
+      "required": [
+        "width",
+        "height",
+        "background",
+        "transparent"
+      ],
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 64,
+          "maximum": 4096
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 64,
+          "maximum": 4096
+        },
+        "background": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "transparent": {
+          "type": "boolean"
+        }
+      }
+    },
+    "render": {
+      "type": "object",
+      "required": [
+        "mode",
+        "pixel_block_size"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "original",
+            "pixel"
+          ]
+        },
+        "pixel_block_size": {
+          "enum": [
+            4,
+            8,
+            12,
+            16,
+            24,
+            32
+          ]
+        }
+      }
+    },
+    "coordinate_system": {
+      "const": {
+        "unit": "canvas_px",
+        "origin": "top_left",
+        "position_anchor": "fragment_center",
+        "rotation": "clockwise_degrees",
+        "scale": "source_cutout_multiplier"
+      }
+    },
+    "generation": {
+      "type": "object",
+      "required": [
+        "query",
+        "seed",
+        "rule"
+      ],
+      "properties": {
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 999999
+        },
+        "rule": {
+          "enum": [
+            "isolation",
+            "openness",
+            "tension",
+            "fragmentation"
+          ]
+        }
+      }
+    },
+    "fragments": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 400,
+      "items": {
+        "$ref": "#/$defs/fragment"
+      }
+    },
+    "connections": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "$ref": "#/$defs/connection"
+      }
+    },
+    "connectivity_policy": {
+      "type": "string",
+      "description": "视觉接近、重叠与图层次序不推导建筑连通。"
+    },
+    "authored": {
+      "type": "object",
+      "required": [
+        "attributes"
+      ],
+      "properties": {
+        "attributes": {
+          "type": "object",
+          "description": "作者扩展属性；不覆盖源影片事实。"
+        }
+      }
+    },
+    "asset_bundle": {
+      "type": "object",
+      "description": "导出时包含每个片段的原图、mask 和 cutout 原始字节，包括已删除片段。",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "source",
+          "mask",
+          "cutout"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^data:image/(png|jpeg);base64,"
+          },
+          "mask": {
+            "type": "string",
+            "pattern": "^data:image/(png|jpeg);base64,"
+          },
+          "cutout": {
+            "type": "string",
+            "pattern": "^data:image/(png|jpeg);base64,"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "asset": {
+      "type": "object",
+      "required": [
+        "url",
+        "sha256",
+        "size",
+        "original_path"
+      ],
+      "properties": {
+        "url": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "size": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "original_path": {
+          "type": "string"
+        }
+      }
+    },
+    "fragment": {
+      "type": "object",
+      "required": [
+        "fragment_id",
+        "source_scene_id",
+        "architectural_category",
+        "position",
+        "rotation",
+        "scale",
+        "base_size",
+        "layer_order",
+        "deleted",
+        "assets",
+        "source_derived",
+        "authored",
+        "arrangement"
+      ],
+      "properties": {
+        "fragment_id": {
+          "type": "string",
+          "description": "稳定元素 ID；档案图片使用 archive: 加原 record_id，增加掩膜不改变该 ID。"
+        },
+        "source_scene_id": {
+          "type": "string",
+          "description": "稳定来源记录 ID；provider scene_id 在 film_provenance 中保留原值或 null。"
+        },
+        "architectural_category": {
+          "type": "string",
+          "description": "源分类，只读；作者分类在 authored 中。"
+        },
+        "position": {
+          "type": "object",
+          "required": [
+            "x",
+            "y"
+          ],
+          "properties": {
+            "x": {
+              "type": "number"
+            },
+            "y": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false,
+          "description": "片段中心，画布像素坐标，左上角为原点。"
+        },
+        "rotation": {
+          "type": "number",
+          "minimum": -36000,
+          "maximum": 36000,
+          "description": "绕片段中心的顺时针角度。"
+        },
+        "scale": {
+          "type": "object",
+          "required": [
+            "x",
+            "y"
+          ],
+          "properties": {
+            "x": {
+              "type": "number",
+              "minimum": 0.02,
+              "maximum": 20
+            },
+            "y": {
+              "type": "number",
+              "minimum": 0.02,
+              "maximum": 20
+            }
+          },
+          "description": "相对原始透明 cutout 的 X/Y 缩放倍率。"
+        },
+        "base_size": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "layer_order": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "从后到前连续且唯一；含软删除片段。"
+        },
+        "deleted": {
+          "type": "boolean",
+          "description": "软删除标记；保留来源、变换及连接。"
+        },
+        "assets": {
+          "type": "object",
+          "required": [
+            "source",
+            "mask",
+            "cutout"
+          ],
+          "properties": {
+            "source": {
+              "$ref": "#/$defs/asset"
+            },
+            "mask": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/asset"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "cutout": {
+              "$ref": "#/$defs/asset"
+            }
+          }
+        },
+        "source_derived": {
+          "type": "object",
+          "required": [
+            "image_id",
+            "film_provenance",
+            "segmentation"
+          ],
+          "description": "原始影片来源、复核证据、SAM 方法和提示；不可被作者属性覆盖。"
+        },
+        "authored": {
+          "type": "object",
+          "required": [
+            "name",
+            "architectural_category",
+            "notes",
+            "attributes"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "architectural_category": {
+              "type": "string"
+            },
+            "notes": {
+              "type": "string"
+            },
+            "attributes": {
+              "type": "object",
+              "description": "作者扩展属性；不覆盖源影片事实。"
+            }
+          }
+        },
+        "arrangement": {
+          "type": "object",
+          "description": "AI 检索及设计布局的来源记录，不等同建筑连通证据。"
+        }
+      }
+    },
+    "connection": {
+      "type": "object",
+      "required": [
+        "id",
+        "from",
+        "to",
+        "kind",
+        "origin",
+        "enabled",
+        "attributes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "passage",
+            "adjacency",
+            "threshold",
+            "sightline"
+          ]
+        },
+        "origin": {
+          "const": "authored"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "attributes": {
+          "type": "object",
+          "description": "作者扩展属性；不覆盖源影片事实。"
+        }
+      },
+      "description": "显式作者连接；仅在两端未删除且 enabled 时供世界生成器使用。"
+    }
+  }
+}

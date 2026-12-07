@@ -1,0 +1,15 @@
+/* 嵌入时只去掉重复导航，保留现有画廊、编辑器和全部工具。 */
+.workflow-embedded .hybrid-stages{display:none!important}
+.workflow-embedded[data-app=archive] .masthead .brand,.workflow-embedded[data-app=archive] .edition{display:none}
+.workflow-embedded[data-app=archive] .masthead{min-height:48px;height:48px;margin-top:0}
+.workflow-embedded[data-app=archive] .masthead nav{margin-left:0}
+.workflow-embedded[data-app=studio] .app-header>.brand{display:none}
+.workflow-embedded[data-app=studio] .app-header{min-height:65px;padding-top:12px;padding-bottom:12px}
+.workflow-embedded[data-app=studio] #return-project{display:none}
+.workflow-embedded[data-app=studio] .workspace{height:calc(100dvh - 130px)}
+/* 嵌入档案省去重复大幅品牌介绍，将首屏留给影像与筛选。 */
+.workflow-embedded .introduction{padding-top:16px!important;padding-bottom:20px!important;min-height:0!important;gap:24px!important}.workflow-embedded .introduction h1{font-size:36px!important;margin:10px 0!important}.workflow-embedded .introduction .eyebrow{display:none}.workflow-embedded .intro-copy{font-size:11px}.workflow-embedded footer{display:none!important}.workflow-embedded .introduction .intro-copy p{margin-top:0}.workflow-embedded .card-meta .filename{display:none}
+@media(max-width:900px){.workflow-embedded .introduction{padding-top:10px!important;padding-bottom:12px!important}.workflow-embedded .introduction h1{font-size:28px!important}.workflow-embedded .intro-copy{display:none}.workflow-embedded .introduction{display:block!important}}
+
+/* 全局品牌由主壳承担；独立 Archive 保留原有完整标题。 */
+.workflow-embedded[data-app=archive] .introduction>div:first-child{display:none!important}

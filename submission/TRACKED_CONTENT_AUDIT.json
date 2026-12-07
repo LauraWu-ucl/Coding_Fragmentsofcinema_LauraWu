@@ -1,0 +1,12 @@
+{
+  "scope": "actual Git index, not only working-directory candidates",
+  "staged_files": 492,
+  "banned_media_model_private_paths": [],
+  "credential_pattern_hits": [],
+  "unauthorised_tutor_notebooks": [],
+  "raw_private_conversation_records": "No conversation exports included; source dialogue instructions are code, not user histories",
+  "status": "PASS",
+  "all_437_manifest_entries_staged": true,
+  "ignore_rule_correction": "Restricted role-asset exclusion to asset tree so case-insensitive Git does not omit production characters source",
+  "licensing_gate": "Resolved by explicit author approval: AGPL-3.0-only for author-owned code"
+}

@@ -1,0 +1,395 @@
+/* 展览主题。覆盖 Gradio 的语义色值，让原生组件保持一致。 */
+:root, body, .gradio-container, .gradio-container.dark {
+  color-scheme: dark;
+  --paper: #f1eee8;
+  --muted: #929292;
+  --gold: #c5a47e;
+  --line: #343434;
+  --surface: #1b1b1b;
+  --canvas: #101010;
+  --display-type: "Instrument Serif", "Baskerville", Georgia, serif;
+  --mono-type: "IBM Plex Mono", Menlo, monospace;
+  --body-background-fill: var(--canvas);
+  --body-text-color: var(--paper);
+  --body-text-color-subdued: var(--muted);
+  --block-background-fill: transparent;
+  --block-border-color: var(--line);
+  --block-border-width: 0px;
+  --block-radius: 2px;
+  --block-shadow: none;
+  --block-title-text-color: var(--muted);
+  --block-label-background-fill: transparent;
+  --block-label-text-color: var(--muted);
+  --input-background-fill: var(--surface);
+  --input-border-color: var(--line);
+  --input-border-color-focus: var(--gold);
+  --input-shadow: none;
+  --input-radius: 2px;
+  --border-color-primary: var(--line);
+  --background-fill-primary: var(--canvas);
+  --background-fill-secondary: var(--surface);
+  --color-accent: var(--gold);
+  --color-accent-soft: #332a22;
+  --slider-color: var(--gold);
+  --table-even-background-fill: #151515;
+  --table-odd-background-fill: var(--surface);
+  --table-border-color: var(--line);
+  background: var(--canvas);
+  color: var(--paper);
+}
+.gradio-container {
+  max-width: 1560px !important;
+  margin-inline: auto !important;
+  padding: 24px clamp(18px, 4vw, 68px) 48px !important;
+}
+.gradio-container footer { display: none !important; }
+.gradio-container :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+/* 首屏将档案原图与项目名称叠放，保留文字对比度。 */
+#masthead { background: transparent; }
+.exhibition-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: clamp(285px, 29vw, 430px);
+  display: flex;
+  align-items: end;
+  border-block: 1px solid var(--line);
+  margin-bottom: 28px;
+  background: #151412;
+}
+.hero-frame {
+  position: absolute;
+  z-index: -2;
+  right: 0;
+  inset-block: 0;
+  width: 78%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 43%;
+  filter: saturate(.74);
+}
+.exhibition-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, #101010 1%, #101010ef 20%, #10101077 61%, #10101010 100%),
+              linear-gradient(0deg, #101010dc, transparent 55%);
+}
+.hero-copy { padding: 42px 16px 40px clamp(20px, 3.7vw, 58px); }
+.folio, .hero-nav, .range-ends, .methodology ol {
+  font: 11px/1.5 var(--mono-type);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.folio { color: var(--gold); display: flex; gap: 10px; align-items: center; margin: 0 0 18px; }
+.folio span { width: 20px; height: 1px; background: var(--gold); }
+.exhibition-hero h1 {
+  font: 400 clamp(40px, 6vw, 93px)/.91 var(--display-type);
+  letter-spacing: -.045em;
+  margin: 0;
+  color: var(--paper);
+}
+.exhibition-hero h1 em { color: var(--gold); font-weight: inherit; }
+.project-subtitle { color: var(--paper); font: 400 clamp(16px, 2vw, 26px)/1.1 var(--display-type); margin: 16px 0 0; }
+/* 副标题与项目导语沿用现有衬线字和暖色层级。 */
+.research-question { color: #d7d0c8; font-size: clamp(13px, 1.2vw, 16px); line-height: 1.6; max-width: 430px; margin: 20px 0 0; }
+.hero-nav { position: absolute; right: 24px; top: 22px; display: flex; flex-wrap: wrap; gap: 16px; }
+.hero-nav a { color: var(--paper); text-decoration: none; transition: color .18s ease; }
+.hero-nav a:hover { color: var(--gold); }
+
+/* 档案与输出各自保留足够宽度。中等屏幕将拼贴移到下一行。 */
+#exhibition-grid { display: grid !important; grid-template-columns: minmax(190px, .96fr) minmax(0, 1.85fr) minmax(0, 2.12fr); gap: clamp(16px, 2.45vw, 38px); align-items: start; }
+#exhibition-grid > *, #architecture > * { min-width: 0 !important; width: 100%; }
+#research-controls { background: var(--surface); border-top: 1px solid var(--gold); padding: 17px 15px 18px; gap: 12px; }
+.panel-heading { border-bottom: 1px solid var(--line); padding-bottom: 10px; }
+.gradio-container .panel-heading h2, .methodology h2 {
+  font: 400 clamp(24px, 2.2vw, 36px)/1.05 var(--display-type);
+  letter-spacing: -.025em;
+  margin: 0;
+  color: var(--paper);
+}
+#research-controls .panel-heading h2 { font-size: 24px; }
+.gradio-container .gold-button, .gradio-container .outline-button {
+  min-height: 39px;
+  border-radius: 2px;
+  box-shadow: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background .18s ease, border-color .18s ease;
+}
+.gradio-container .gold-button { background: var(--gold); color: #14110e; border: 1px solid var(--gold); }
+.gradio-container .gold-button:hover { background: #dec19d; }
+.gradio-container .outline-button { background: var(--canvas); border: 1px solid #53473a; color: var(--paper); }
+.gradio-container .outline-button:hover { background: #2a231d; border-color: var(--gold); }
+#research-controls input, #research-controls textarea { color: var(--paper); accent-color: var(--gold); }
+#research-controls input:not([type="range"]), #research-controls textarea { background: var(--canvas); }
+.range-ends { display: flex; justify-content: space-between; gap: 6px; color: var(--muted); font-size: 9px; letter-spacing: 0; }
+#semantic-distance { margin-top: 6px; }
+#research-controls label, #research-controls summary, #ranked-metadata summary, #study-exports label {
+  color: var(--paper);
+}
+.gradio-container .exhibition-gallery { background: var(--canvas); min-width: 0; }
+.exhibition-gallery :is(.grid-container, .gallery-container) { padding: 0; background: transparent; }
+.exhibition-gallery :is(.thumbnail-item, .gallery-item) {
+  border-radius: 2px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  transition: border-color .18s ease, filter .18s ease;
+}
+.exhibition-gallery :is(.thumbnail-item, .gallery-item):hover { border-color: var(--gold); filter: brightness(1.1); }
+.archive-gallery :is(.thumbnail-item, .gallery-item) { min-height: 112px; }
+.exhibition-gallery .caption-label {
+  font: 10px/1.4 var(--mono-type);
+  color: var(--paper);
+  background: #101010e8;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+  text-overflow: clip;
+  max-width: 100%;
+  text-align: left;
+  padding: 3px 6px;
+}
+.exhibition-gallery .grid-container.pt-6 { padding-top: 28px; }
+.selected-gallery { border-top: 1px solid var(--gold); padding-top: 10px; }
+.selected-gallery :is(.thumbnail-item, .gallery-item) { border-color: #78634b; }
+.gradio-container .exhibition-image { background: var(--surface); border: 1px solid var(--line); padding: 0; overflow: hidden; }
+.exhibition-image img { width: 100%; height: auto; object-fit: contain; display: block; }
+#ranked-metadata { min-width: 0; max-width: 100%; overflow: hidden; }
+
+/* 将三维预览、Blender 与下载放入独立区段。 */
+#architecture { display: grid !important; grid-template-columns: minmax(0, 2.15fr) minmax(0, 1fr); gap: clamp(18px, 3vw, 48px); padding-top: 30px; margin-top: 18px; border-top: 1px solid var(--line); }
+#architecture-actions { padding: 14px 18px 16px; background: var(--surface); align-self: start; border-top: 1px solid var(--gold); }
+#composition-note p { color: var(--muted); font: 12px/1.8 var(--mono-type); }
+#composition-note strong { color: var(--gold); }
+#blender-status p { color: var(--gold); }
+#study-exports { max-width: 100%; min-width: 0; overflow-wrap: anywhere; }
+.methodology { border-top: 1px solid var(--line); margin-top: 30px; padding: 25px 0 22px; }
+.methodology ol { display: flex; flex-wrap: wrap; gap: 10px 15px; list-style: none; margin: 19px 0 12px; padding: 0; color: var(--gold); }
+.methodology li:not(:last-child)::after { content: "→"; margin-left: 15px; color: var(--muted); }
+.methodology p { color: var(--muted); max-width: 700px; font-size: 13px; line-height: 1.7; }
+
+@media (max-width: 1100px) {
+  #exhibition-grid { grid-template-columns: minmax(190px, 1fr) minmax(0, 3fr); }
+  #montage-study { grid-column: 2; }
+  #research-controls { grid-row: span 2; }
+}
+@media (max-width: 660px) {
+  #exhibition-grid, #architecture { grid-template-columns: minmax(0, 1fr); }
+  #research-controls, #montage-study { grid-area: auto; }
+  .hero-copy { padding: 72px 12px 24px 16px; }
+  .hero-nav { inset: 15px auto auto 16px; gap: 12px; }
+  .hero-frame { width: 100%; }
+  .exhibition-hero::after { background: linear-gradient(90deg, #101010ef 0%, #10101055 100%), linear-gradient(0deg, #101010cb, transparent); }
+  .exhibition-hero h1 { font-size: clamp(30px, 10vw, 56px); }
+  .archive-gallery :is(.thumbnail-item, .gallery-item) { min-height: 90px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-nav a, .exhibition-gallery *, .gradio-container .gold-button,
+  .gradio-container .outline-button { transition: none !important; }
+}
+
+/* 新研究区沿用展览的分隔线、表面与标题样式。 */
+.gradio-container .research-study {
+  margin-top: 22px;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  padding-top: 18px;
+  background: transparent;
+}
+#shift-notes { font-variant-numeric: tabular-nums; }
+
+/* 用棋盘底显示剪影的透明区域，下载文件仍保留原始透明通道。 */
+.alpha-preview {
+  background-color: #22201d !important;
+  background-image: conic-gradient(#2e2b27 25%, transparent 0 50%, #2e2b27 0 75%, transparent 0) !important;
+  background-size: 20px 20px !important;
+}
+
+/* 在侧栏中覆盖 Gradio 两套主题色，保证所有原生控件状态都清晰。 */
+#research-controls, #source-fragment-select {
+  --control-bg: #222222;
+  --control-hover: #302c27;
+  --control-current: #392f24;
+  --control-border: #74685b;
+  --control-text: #f1eee8;
+  --input-background-fill: #151515;
+  --input-border-color: var(--control-border);
+  --input-placeholder-color: #b7afa4;
+  --input-border-color-focus: #ead0ac;
+  --checkbox-background-color: #151515;
+  --checkbox-background-color-hover: #2e2922;
+  --checkbox-background-color-focus: #2e2922;
+  --checkbox-background-color-selected: #c5a47e;
+  --checkbox-border-color: #a69989;
+  --checkbox-border-color-hover: #d9ba92;
+  --checkbox-border-color-selected: #c5a47e;
+  --checkbox-label-background-fill: var(--control-bg);
+  --checkbox-label-background-fill-hover: var(--control-hover);
+  --checkbox-label-background-fill-selected: var(--control-current);
+  --checkbox-label-border-color: var(--control-border);
+  --checkbox-label-border-color-hover: #a68c6d;
+  --checkbox-label-border-color-selected: #c5a47e;
+  --checkbox-label-text-color: var(--control-text);
+  --checkbox-label-text-color-selected: #fff4e6;
+  --slider-color: #c5a47e;
+}
+#research-controls { min-width: 0; }
+#research-controls :is(input, textarea, select) { color: var(--control-text); }
+#research-controls :is(input, textarea)::placeholder { color: #b7afa4; opacity: 1; }
+#research-controls label:has(input:is([type="radio"],[type="checkbox"])) {
+  background: var(--control-bg);
+  color: var(--control-text);
+  border: 1px solid var(--control-border);
+  border-radius: 3px;
+  padding: 6px 8px;
+  min-width: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: normal;
+}
+#research-controls label:has(input:is([type="radio"],[type="checkbox"]):hover),
+#research-controls label:has(input:is([type="radio"],[type="checkbox"])):hover {
+  background: var(--control-hover);
+  border-color: #a68c6d;
+}
+#research-controls label:has(input:is([type="radio"],[type="checkbox"]):checked) {
+  background: var(--control-current);
+  border-color: #c5a47e;
+  color: #fff4e6;
+}
+#research-controls input:is([type="radio"],[type="checkbox"]) {
+  flex: 0 0 auto;
+  accent-color: #c5a47e;
+}
+#research-controls input[type="range"] { accent-color: #c5a47e; min-width: 0; }
+#research-controls :is(input,textarea,button):focus-visible,
+#research-controls label:has(input:is([type="radio"],[type="checkbox"]):focus-visible),
+#source-fragment-select :is(input,button):focus-visible {
+  outline: 2px solid #ead0ac;
+  outline-offset: 2px;
+}
+#research-controls :is(input,textarea,button):disabled,
+#research-controls label:has(input:disabled) {
+  color: #b5aea3;
+  background-color: #292929;
+  border-color: #706b64;
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+/* 已选片段在金色左边框的摘要内标识，窄屏时四个图框依次堆叠。 */
+#source-fragments { padding: 20px clamp(10px,2vw,24px); background: #151515; gap: 16px; }
+#source-fragment-select { max-width: 46rem; min-width: 0; }
+#source-fragment-summary {
+  border-left: 3px solid #c5a47e;
+  background: #24211e;
+  padding: 10px 14px;
+  overflow-wrap: anywhere;
+}
+#source-stage-grid { display: grid !important; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+#source-stage-grid .source-stage {
+  background: #1b1b1b;
+  border: 1px solid #393531;
+  padding: 12px;
+  gap: 10px;
+  min-width: 0 !important;
+}
+#source-stage-grid .source-stage h3 { color: #f1eee8; margin: 0; font-size: 15px; line-height: 1.4; }
+#source-stage-grid .source-stage img { object-fit: contain !important; }
+#source-stage-grid .stage-hint p { color: #b7afa4; font-size: 12px; margin: 0; }
+#source-technical, #source-technical-note { min-width: 0; overflow-wrap: anywhere; }
+#source-technical-note a { color: #d9ba92; }
+@media (max-width: 660px) {
+  #source-stage-grid { grid-template-columns: minmax(0,1fr); }
+}
+
+/* 评审单选四种状态单独配色，覆盖 Gradio 的浅色默认背景。 */
+#review-judgment {
+  --checkbox-label-background-fill: #222222;
+  --checkbox-label-background-fill-hover: #302a23;
+  --checkbox-label-background-fill-selected: #403323;
+  --checkbox-label-text-color: #f1eee8;
+  --checkbox-label-text-color-selected: #fff4e6;
+  --checkbox-background-color: #171717;
+  --checkbox-background-color-selected: #c5a47e;
+}
+#review-judgment label:has(input[type="radio"]) {
+  min-width: 0;
+  color: #f1eee8;
+  background: #222222;
+  border: 1px solid #8c7b65;
+  border-radius: 3px;
+  white-space: normal;
+}
+#review-judgment label:has(input[type="radio"]):hover {
+  background: #302a23;
+  border-color: #dbc09c;
+}
+#review-judgment label:has(input[type="radio"]:checked) {
+  background: #403323;
+  color: #fff4e6;
+  border-color: #c5a47e;
+}
+#review-judgment label:has(input[type="radio"]:checked):hover { background: #4a3a27; }
+#review-judgment label:has(input[type="radio"]:focus-visible) {
+  outline: 2px solid #ead0ac;
+  outline-offset: 2px;
+}
+#review-judgment label:has(input[type="radio"]:disabled) {
+  background: #292929;
+  color: #b8b0a5;
+  border: 1px dashed #756d61;
+  cursor: not-allowed;
+  opacity: 1;
+}
+#review-judgment input[type="radio"] { accent-color: #c5a47e; flex-shrink: 0; }
+
+/* 空态始终用文字提示，成功才显示图像或可下载文件。 */
+.gradio-container .preview-empty {
+  padding: 10px 12px;
+  background: #1b1b1b;
+  border: 1px dashed #74685b;
+  border-radius: 3px;
+}
+.gradio-container .preview-empty p, #pilot-export-empty p {
+  margin: 0;
+  color: #c8bfb4;
+  font-size: 13px;
+  line-height: 1.5;
+}
+#reference-preview img, #review-preview img { object-fit: contain !important; }
+#pilot-export-download { min-height: 0; }
+
+/* 限制外层宽度，让长来源表在自己的容器中滚动。 */
+.gradio-container {
+  box-sizing: border-box;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+.gradio-container :is(main,.research-study) { min-width: 0; }
+
+/* 像素对照紧邻控制项，两栏保留同一纵横比。 */
+#pixel-montage-pair { flex-wrap: nowrap; align-items: start; gap: 10px; }
+#pixel-montage-pair .pixel-montage-tile { min-width: 0 !important; flex-basis: 0; }
+#pixel-montage-pair h3 { color: #f1eee8; margin: 0; font: 600 13px/1.35 var(--body-font, sans-serif); }
+#pixel-montage-pair img { object-fit: contain !important; }
+#pixel-preview-status p { font-size: 12px; margin: 0; }
+#pixel-png { min-height: 0; }
+
+/* 课堂版把可玩世界放在主宽栏，影像检索保留在同一页面。 */
+#exhibition-grid { grid-template-columns: minmax(205px, 1fr) minmax(0, 4fr); }
+#research-controls { grid-column: 1; grid-row: 1 / span 2; }
+#presentation-output, #image-archive { grid-column: 2; }
+#playable-actions { align-items: center; }
+#playable-actions > * { flex: 0 1 auto; }
+.playable-fallback { display: inline-block; padding: .55rem .75rem; color: #eed1ad !important; }
+.playable-frame { display: block; width: 100%; height: clamp(540px, 78vh, 850px); border: 1px solid #514438; background: #101010; }
+#presentation-mode label { color: #f1eee8 !important; background: #25211c !important; }
+#presentation-mode label:has(input:checked) { border-color: #c5a47e !important; }
+@media (max-width: 760px) {
+  #exhibition-grid { grid-template-columns: minmax(0, 1fr); }
+  #research-controls, #presentation-output, #image-archive { grid-column: auto; grid-row: auto; }
+}

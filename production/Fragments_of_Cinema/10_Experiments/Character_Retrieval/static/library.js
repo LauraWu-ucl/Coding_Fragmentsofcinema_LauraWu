@@ -1,0 +1,8 @@
+// 只使用库中稳定 ID；邀请配置独立保存，禁止修改生产空间。
+(async()=>{const $=id=>document.getElementById(id);try{const config=await(await fetch('/api/config')).json(),data=await(await fetch('/api/library')).json();
+for(const c of data.characters){const o=new Option(c.name+' · '+c.film,c.character_id);$('library-character').add(o);}
+for(const s of data.spaces){const o=new Option(s.name+' · saved snapshot r'+s.revision,s.snapshot_id);o.dataset.canvasId=s.canvas_id;$('library-space').add(o);}
+$('invite-character').disabled=!data.characters.length||!data.spaces.length;$('library-status').textContent=data.characters.length+' saved characters · '+data.spaces.length+' read-only authored spaces. Architecture remains unchanged.';
+for(const e of data.encounters){const a=document.createElement('a');a.href='/encounter?session='+e.encounter_id;a.textContent=e.character_name+' / '+e.canvas_name;const p=document.createElement('p');p.append(a);$('previous-encounters').append(p);}
+$('invite-character').onclick=async()=>{$('invite-character').disabled=true;$('library-status').textContent='Preparing the selected character and immutable space snapshot…';try{const r=await fetch('/api/invite',{method:'POST',headers:{'Content-Type':'application/json','X-Session-Token':config.token},body:JSON.stringify({character_id:$('library-character').value,snapshot_id:$('library-space').value})});const d=await r.json();if(!r.ok)throw Error(d.error);location.href='/encounter?session='+d.encounter_id;}catch(e){$('library-status').textContent=e.message;$('invite-character').disabled=false;}};
+}catch(e){$('library-status').textContent='Library unavailable: '+e.message;}})();

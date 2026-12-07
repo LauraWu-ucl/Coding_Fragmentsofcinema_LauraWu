@@ -1,0 +1,61 @@
+<!doctype html>
+<!-- 独立本地编辑器；不引入旧 Gradio、Three.js 或数据下载代码。 -->
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fragments of Cinema — Montage Studio</title>
+  <meta name="description" content="An editable cinematic montage studio with verified film fragments, preserved SAM masks and authored spatial connections.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23c8f58c' d='M3 3h23v6H9v7h13v6H9v9H3z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/studio.css"><script type="module" src="/studio.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <a class="brand" href="/" aria-label="Fragments of Cinema studio"><span class="brand-mark">F<span>c</span></span><span>FRAGMENTS <i>OF</i> CINEMA<small>EDITABLE MONTAGE STUDIO <b> / 01</b></small></span></a>
+    <div class="document-name"><input id="title" aria-label="Montage title" value="Untitled cinematic study" maxlength="200"><span id="save-state">Local workspace</span></div>
+    <div class="header-actions"><button id="open-json">↥ <span>Open JSON</span></button><button id="save-json">↓ <span>Save JSON</span></button><button id="export-png" class="primary">Export PNG <span>↗</span></button></div>
+    <input type="file" id="file-input" accept=".json,application/json" hidden>
+  </header>
+
+  <main class="workspace">
+    <aside class="library">
+      <div class="panel-heading"><h2>Source fragments</h2><span class="count">07</span></div>
+      <p class="panel-intro">Cinema, taken apart.<br>Choose the pieces of your next space.</p>
+      <div class="library-meta"><span class="status-dot"></span> VERIFIED FILM + SAM MASKS</div>
+      <div id="source-list" class="source-list"></div>
+      <div class="library-foot"><span>↳</span> Source IDs and original masks<br>travel with every composition.</div>
+    </aside>
+
+    <section class="editor">
+      <div class="editor-heading"><div><span class="eyebrow">THE COMPOSITION ROOM</span><h1>A space between films<span>.</span></h1></div><span class="prototype-label">LOCAL PROTOTYPE <span class="status-dot"></span></span></div>
+      <section class="generator" aria-label="AI arrangement">
+        <div class="concept-field"><label for="query">01 / CONCEPT</label><input id="query" value="isolation" maxlength="300" placeholder="Describe a spatial feeling…" list="concepts"><datalist id="concepts"><option value="isolation"><option value="openness"><option value="tension"><option value="fragmentation"><option value="staircase"><option value="corridor"></datalist></div>
+        <div><label for="rule">COMPOSITION</label><select id="rule"><option value="isolation">Isolation</option><option value="openness">Openness</option><option value="tension">Tension</option><option value="fragmentation">Fragmentation</option></select></div>
+        <div class="compact"><label for="fragment-count">PIECES</label><select id="fragment-count"><option>2</option><option>3</option><option>4</option><option selected>5</option><option>6</option><option>7</option></select></div>
+        <div class="compact seed"><label for="seed">SEED</label><input type="number" id="seed" min="0" max="999999" value="42"></div>
+        <button id="generate" class="generate">✧ Arrange</button>
+      </section>
+      <div class="canvas-toolbar"><div class="tool-group"><button id="undo" title="Undo (⌘/Ctrl Z)" aria-label="Undo">↶</button><button id="redo" title="Redo (⌘/Ctrl Shift Z)" aria-label="Redo">↷</button><span class="divider"></span><button id="select-tool" class="active" title="Select and transform">↖ <span>Select</span></button><button id="connect-tool" title="Create explicit architectural connections">⌁ <span>Connect</span></button></div><div class="render-tools"><div class="mode-switch" aria-label="Render mode"><button id="original-mode" class="active">Original</button><button id="pixel-mode">Pixel Mode</button></div><button id="focus-canvas" aria-label="Focus canvas" title="Expand editing canvas">⛶</button></div></div>
+      <div class="stage-viewport" id="stage-viewport"><div class="stage-surround" id="stage-surround"><div class="canvas-tag">STUDY <span id="study-label">001</span></div><canvas id="canvas" width="2400" height="1440" tabindex="0" aria-label="Editable montage canvas. Select fragments, drag to move, use corner handles to resize and circular handle to rotate."></canvas><div id="loading" class="loading">Loading the composition…</div></div></div>
+      <div class="canvas-status"><span id="stage-info">2400 × 1440 <i>·</i> 5 fragments</span><span id="interaction-hint">Drag to move · corners to resize · ○ to rotate</span><div class="zoom"><button id="zoom-out" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="zoom-in" aria-label="Zoom in">+</button></div></div>
+      <div class="editor-bottom"><span class="status-dot"></span><span id="generation-info">CLIP retrieval + seeded composition</span><span class="bottom-note">Visual arrangement ≠ architectural connectivity</span></div>
+    </section>
+
+    <aside class="properties">
+      <div class="inspector-tabs"><button id="properties-tab" class="active">Inspector</button><button id="connections-tab">Connections <span id="edge-count">0</span></button></div>
+      <section id="inspector-pane">
+        <div id="empty-selection" class="empty-selection"><div>↖</div><h3>Every fragment, a possibility.</h3><p>Select a piece on the canvas<br>to shape its place in the scene.</p></div>
+        <div id="selected-properties" hidden>
+          <div class="selection-title"><span class="eyebrow">SELECTED FRAGMENT</span><h3 id="selected-name"></h3><span id="selected-film"></span></div>
+          <div class="property-section"><label for="authored-name">Authored name</label><input id="authored-name" maxlength="200"><div class="fields-two"><div><label for="pos-x">X position</label><input id="pos-x" type="number" step="1"></div><div><label for="pos-y">Y position</label><input id="pos-y" type="number" step="1"></div></div><div class="fields-two"><div><label for="rotation">Rotation <span>°</span></label><input id="rotation" type="number" step="1"></div><div><label for="scale">Scale <span>%</span></label><input id="scale" type="number" step="1" min="2" max="2000"></div></div><div class="fields-two"><div><label for="width">Width <span>px</span></label><input id="width" type="number" min="1" step="1"></div><div><label for="height">Height <span>px</span></label><input id="height" type="number" min="1" step="1"></div></div><label for="authored-category">Authored category</label><input id="authored-category"><label for="notes">Design notes</label><textarea id="notes" rows="2" placeholder="What could this fragment become?"></textarea></div>
+          <div class="property-section"><div class="section-label">SOURCE / READ ONLY <span>↗</span></div><img id="source-preview" alt="Original verified film still"><div id="provenance"></div><div class="source-links"><a id="source-link" target="_blank" rel="noreferrer">Film source ↗</a><a id="mask-link" target="_blank">SAM mask ↗</a></div></div>
+        </div>
+        <div class="property-section canvas-settings"><div class="section-label">CANVAS & RENDER</div><div class="canvas-options"><label><input id="transparent" type="checkbox"> Transparent background</label><input id="background" type="color" value="#dcd3c1" aria-label="Canvas background color"></div><div class="pixel-options"><label for="pixel-block">Pixel color block</label><select id="pixel-block"><option>4</option><option>8</option><option selected>12</option><option>16</option><option>24</option><option>32</option></select><span>px</span></div><p class="microcopy">Original SAM alpha is preserved in both modes.</p></div>
+      </section>
+      <section id="connections-pane" hidden><div class="connection-intro"><span class="eyebrow">EXPLICIT SPATIAL GRAPH</span><h3>Author a relationship.</h3><p>Choose Connect, then click two fragments. These connections are authored design decisions.</p><label for="connection-kind">New connection type</label><select id="connection-kind"><option value="passage">Passage</option><option value="adjacency">Adjacency</option><option value="threshold">Threshold</option><option value="sightline">Sightline</option></select><button id="start-connect">⌁ Connect two fragments</button><p class="microcopy">Overlaps never create connections. Deleted endpoints suspend a connection until restored. Guide lines are excluded from PNG.</p></div><div id="connection-list"></div></section>
+      <section class="layers-section"><div class="section-label">LAYERS <span id="layer-count"></span></div><p class="microcopy">Top row = front · drag rows to reorder</p><div id="layer-list"></div><div class="layer-actions"><button id="layer-up" title="Bring forward" aria-label="Bring forward">↑</button><button id="layer-down" title="Send backward" aria-label="Send backward">↓</button><button id="delete" class="delete-button" title="Delete selected fragment">⌫ Delete</button></div><details id="deleted-drawer"><summary>Deleted fragments <span id="deleted-count">0</span></summary><div id="deleted-list"></div></details></section>
+    </aside>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <footer class="app-footer"><span>FRAGMENTS OF CINEMA</span><span>Film fragments → authored montage → future playable world</span><span>RC11 / DfPI</span></footer>
+</body>
+</html>

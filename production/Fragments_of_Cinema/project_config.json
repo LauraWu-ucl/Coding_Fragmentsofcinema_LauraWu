@@ -1,0 +1,52 @@
+{
+  "schema": "fragments-of-cinema.registry",
+  "schema_version": 1,
+  "canonical_project_root": "/Users/wudi/Desktop/skills/Fragments_of_Cinema",
+  "primary_dataset": {
+    "dataset_id": "panoramas_400",
+    "metadata_index": "/Users/wudi/Documents/Codex/2026-11-03/referenced-chatgpt-conversation-this-is-an/outputs/Panoramas_of_Cinema_Archive_Study/data/candidates.jsonl",
+    "media_index": "/Users/wudi/Documents/Codex/2026-11-03/referenced-chatgpt-conversation-this-is-an/outputs/Panoramas_Cinematic_Images/metadata/images.jsonl",
+    "media_root": "/Users/wudi/Documents/Codex/2026-11-03/referenced-chatgpt-conversation-this-is-an/outputs/Panoramas_Cinematic_Images/images",
+    "dataset_root": "/Users/wudi/Documents/Codex/2026-11-03/referenced-chatgpt-conversation-this-is-an/outputs/Panoramas_Cinematic_Images",
+    "expected_records": 400,
+    "id_field": "record_id"
+  },
+  "archive": {
+    "implementation": "01_Project_Code/cinema_archive",
+    "port": 8880,
+    "media_manifest": "02_Datasets/Panoramas_Cinema/media_manifest.json"
+  },
+  "analysis": {
+    "root": "04_Model_Assets/Panoramas_400",
+    "stages": [
+      "clip",
+      "yoloe",
+      "sam"
+    ],
+    "status": "not_indexed"
+  },
+  "exports": {
+    "selection_root": "05_Exports/Archive_Selections",
+    "montage_root": "05_Exports/Montages"
+  },
+  "prototypes": {
+    "archive_A": "/Users/wudi/Documents/Codex/2026-11-03/referenced-chatgpt-conversation-this-is-an/outputs/Fragments_of_Cinema_Archive_Interface",
+    "archive_B_port": 8876,
+    "archive_A_port": 7879,
+    "montage_studio": "09_Editable_Montage_Studio",
+    "montage_port": 7883,
+    "single_world": "/Users/wudi/Documents/Codex/2026-11-03/referenced-chatgpt-conversation-this-is-an/outputs/Fragments_of_Cinema_Playable",
+    "single_world_port": 7875,
+    "multi_world": "/Users/wudi/Documents/Codex/2026-11-03/referenced-chatgpt-conversation-this-is-an/outputs/Fragments_of_Cinema_Multi_Fragment",
+    "multi_world_port": 7878,
+    "gradio_desktop": "01_Project_Code/app.py",
+    "montage_reference_port": 7882,
+    "montage_integration": "09_Editable_Montage_Studio/integration"
+  },
+  "hybrid": {
+    "implementation": "01_Project_Code/hybrid_shell",
+    "port": 8890,
+    "project_root": "05_Exports/Hybrid_Projects",
+    "schema": "fragments-of-cinema.project/1.0"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "python": "3.12.9",
+  "ollama_client": "0.40.16",
+  "qwen_tag": "qwen3:4b",
+  "three_revision": "180",
+  "packages": [
+    {
+      "name": "torch",
+      "version": "2.14.1",
+      "license_metadata": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND MIT",
+      "homepage": null,
+      "project_urls": [
+        "Homepage, https://pytorch.org",
+        "Repository, https://github.com/pytorch/pytorch",
+        "Documentation, https://pytorch.org/docs",
+        "Issue Tracker, https://github.com/pytorch/pytorch/issues",
+        "Forum, https://discuss.pytorch.org"
+      ],
+      "preserved_notices": [
+        "third_party/licenses/torch/LICENSE"
+      ]
+    },
+    {
+      "name": "open_clip_torch",
+      "version": "3.3.0",
+      "license_metadata": "MIT",
+      "homepage": null,
+      "project_urls": [
+        "homepage, https://github.com/mlfoundations/open_clip",
+        "repository, https://github.com/mlfoundations/open_clip"
+      ],
+      "preserved_notices": [
+        "third_party/licenses/open_clip_torch/LICENSE"
+      ]
+    },
+    {
+      "name": "ultralytics",
+      "version": "8.4.183",
+      "license_metadata": "AGPL-3.0",
+      "homepage": null,
+      "project_urls": [
+        "Homepage, https://ultralytics.com",
+        "Source, https://github.com/ultralytics/ultralytics",
+        "Documentation, https://docs.ultralytics.com",
+        "Bug Reports, https://github.com/ultralytics/ultralytics/issues",
+        "Changelog, https://github.com/ultralytics/ultralytics/releases"
+      ],
+      "preserved_notices": [
+        "third_party/licenses/ultralytics/LICENSE"
+      ]
+    },
+    {
+      "name": "gradio",
+      "version": "6.31.0",
+      "license_metadata": "Apache-2.0",
+      "homepage": null,
+      "project_urls": [
+        "Homepage, https://github.com/gradio-app/gradio"
+      ],
+      "preserved_notices": [
+        "third_party/licenses/gradio/LICENSE"
+      ]
+    },
+    {
+      "name": "Pillow",
+      "version": "12.3.0",
+      "license_metadata": "MIT-CMU",
+      "homepage": null,
+      "project_urls": [
+        "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+        "Changelog, https://github.com/python-pillow/Pillow/releases",
+        "Documentation, https://pillow.readthedocs.io",
+        "Funding, https://tidelift.com/subscription/pkg/pypi-pillow?utm_source=pypi-pillow&utm_medium=pypi",
+        "Homepage, https://python-pillow.github.io",
+        "Mastodon, https://fosstodon.org/@pillow",
+        "Source, https://github.com/python-pillow/Pillow"
+      ],
+      "preserved_notices": [
+        "third_party/licenses/Pillow/LICENSE"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.4",
+      "license_metadata": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "homepage": null,
+      "project_urls": [
+        "homepage, https://numpy.org",
+        "documentation, https://numpy.org/doc/",
+        "source, https://github.com/numpy/numpy",
+        "download, https://pypi.org/project/numpy/#files",
+        "tracker, https://github.com/numpy/numpy/issues",
+        "release notes, https://numpy.org/doc/stable/release"
+      ],
+      "preserved_notices": [
+        "third_party/licenses/numpy/LICENSE.txt",
+        "third_party/licenses/numpy/LICENSE.txt",
+        "third_party/licenses/numpy/COPYING",
+        "third_party/licenses/numpy/LICENSE",
+        "third_party/licenses/numpy/dragon4_LICENSE.txt",
+        "third_party/licenses/numpy/LICENSE.md",
+        "third_party/licenses/numpy/LICENSE",
+        "third_party/licenses/numpy/LICENSE.md",
+        "third_party/licenses/numpy/LICENSE.txt",
+        "third_party/licenses/numpy/LICENSE",
+        "third_party/licenses/numpy/LICENSE.md",
+        "third_party/licenses/numpy/LICENSE.md",
+        "third_party/licenses/numpy/LICENSE.md",
+        "third_party/licenses/numpy/LICENSE.md",
+        "third_party/licenses/numpy/LICENSE.md",
+        "third_party/licenses/numpy/LICENSE.md",
+        "third_party/licenses/numpy/LICENSE.md"
+      ]
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "license_metadata": "Apache-2.0",
+      "homepage": null,
+      "project_urls": [
+        "Documentation, https://requests.readthedocs.io",
+        "Source, https://github.com/psf/requests"
+      ],
+      "preserved_notices": [
+        "third_party/licenses/requests/LICENSE",
+        "third_party/licenses/requests/NOTICE"
+      ]
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.15.0",
+      "license_metadata": "MIT License",
+      "homepage": null,
+      "project_urls": [
+        "Download, https://www.crummy.com/software/BeautifulSoup/bs4/download/",
+        "Homepage, https://www.crummy.com/software/BeautifulSoup/bs4/"
+      ],
+      "preserved_notices": [
+        "third_party/licenses/beautifulsoup4/AUTHORS",
+        "third_party/licenses/beautifulsoup4/LICENSE"
+      ]
+    },
+    {
+      "name": "opencv-python",
+      "version": "5.0.0.93",
+      "license_metadata": "Apache 2.0",
+      "homepage": "https://github.com/opencv/opencv-python",
+      "project_urls": [],
+      "preserved_notices": [
+        "third_party/licenses/opencv-python/LICENSE-3RD-PARTY.txt",
+        "third_party/licenses/opencv-python/LICENSE.txt",
+        "third_party/licenses/opencv-python/LICENSE-3RD-PARTY.txt",
+        "third_party/licenses/opencv-python/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2026.10.19",
+      "license_metadata": "MPL-2.0",
+      "homepage": "https://github.com/certifi/python-certifi",
+      "project_urls": [
+        "Source, https://github.com/certifi/python-certifi"
+      ],
+      "preserved_notices": [
+        "third_party/licenses/certifi/LICENSE"
+      ]
+    },
+    {
+      "name": "safetensors",
+      "version": "0.8.0",
+      "license_metadata": null,
+      "homepage": null,
+      "project_urls": [
+        "Homepage, https://github.com/huggingface/safetensors",
+        "Source, https://github.com/huggingface/safetensors"
+      ],
+      "preserved_notices": [
+        "third_party/licenses/safetensors/LICENSE"
+      ]
+    },
+    {
+      "name": "huggingface-hub",
+      "version": "2.2.0",
+      "license_metadata": "Apache-2.0",
+      "homepage": "https://github.com/huggingface/huggingface_hub",
+      "project_urls": [],
+      "preserved_notices": [
+        "third_party/licenses/huggingface-hub/LICENSE"
+      ]
+    },
+    {
+      "name": "timm",
+      "version": "1.0.30",
+      "license_metadata": "Apache-2.0",
+      "homepage": null,
+      "project_urls": [
+        "homepage, https://github.com/huggingface/pytorch-image-models",
+        "documentation, https://huggingface.co/docs/timm/en/index",
+        "repository, https://github.com/huggingface/pytorch-image-models"
+      ],
+      "preserved_notices": [
+        "third_party/licenses/timm/LICENSE"
+      ]
+    },
+    {
+      "name": "ipykernel",
+      "version": "7.4.0",
+      "license_metadata": "BSD-3-Clause",
+      "homepage": null,
+      "project_urls": [
+        "Homepage, https://ipython.org",
+        "Documentation, https://ipykernel.readthedocs.io",
+        "Source, https://github.com/ipython/ipykernel",
+        "Tracker, https://github.com/ipython/ipykernel/issues"
+      ],
+      "preserved_notices": [
+        "third_party/licenses/ipykernel/LICENSE"
+      ]
+    }
+  ]
+}

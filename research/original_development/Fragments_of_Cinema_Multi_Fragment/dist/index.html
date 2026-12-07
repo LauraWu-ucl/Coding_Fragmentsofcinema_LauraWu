@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Three Connected Fragments · Fragments of Cinema</title><link rel="stylesheet" href="./style.css"></head>
+<body><main>
+<!-- 场景、重建参数与原始影片证据保持在同一页面。 -->
+<header><div class="eyebrow">FRAGMENTS OF CINEMA <span>RC11 / PLAYABLE STUDY</span></div><h1>Three Connected Fragments</h1><p>Walk from a film staircase into a corridor and through a doorway into a gallery.</p></header>
+<div class="layout"><section aria-label="Playable architecture">
+<div id="viewport" tabindex="0" aria-label="3D viewport. Use WASD to walk and arrow keys to orbit.">
+<div class="hud"><strong id="level">Loading scene</strong><span id="position"></span></div><p id="error" role="alert" hidden></p>
+</div>
+<div class="toolbar"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Walk</span><span>Drag or <kbd>←</kbd><kbd>→</kbd> Orbit · Scroll Zoom</span><button id="reset">Reset view</button></div>
+<div class="walk" aria-label="On-screen movement"><button data-key="a" aria-label="Walk left">←</button><button data-key="w" aria-label="Walk forward">↑</button><button data-key="s" aria-label="Walk back">↓</button><button data-key="d" aria-label="Walk right">→</button></div>
+<div class="settings"><label>Voxel resolution<select id="resolution"><option value="8">8 steps · coarse</option><option value="12" selected>12 steps · medium</option><option value="20">20 steps · fine</option></select></label><label>Spatial density<select id="density"><option value="1">Sparse</option><option value="3" selected>Medium</option><option value="5">Dense</option></select></label><button id="export" disabled>Export OBJ</button><button id="export-layout" disabled>Export layout JSON</button></div>
+<div id="performance" role="status"></div>
+<details><summary>Edit layout JSON</summary>
+<p>Adjust positions, quarter-turn rotations, scale and port links. Apply to rebuild and check connections.</p>
+<textarea id="layout-json" aria-label="Layout JSON" rows="9" spellcheck="false"></textarea>
+<div class="settings"><button id="apply">Apply layout</button><button id="restore">Restore default layout</button></div>
+</details><p id="route-status" role="status"></p>
+</section><aside aria-labelledby="source-heading"><div class="eyebrow">SOURCE INSPECTOR</div><h2 id="source-heading">Film evidence</h2><label for="source-zone">Fragment</label> <select id="source-zone"></select>
+<figure><img id="source-preview" alt="Original film still"><figcaption id="stage-caption">Original film still</figcaption></figure>
+<div class="stages" aria-label="Source stages"><button data-stage="still" aria-pressed="true">Film still</button><button data-stage="mask" aria-pressed="false">SAM mask</button><button data-stage="cutout" aria-pressed="false">Cutout</button></div>
+<dl><dt>Source ID</dt><dd id="source-id"></dd><dt>Fragment</dt><dd id="fragment"></dd><dt>Transformation</dt><dd id="rule"></dd></dl>
+<p id="inspection" role="status">Select a fragment or click its geometry.</p>
+<p class="credit"><a id="source-link" target="_blank" rel="noopener">FilmGrab source</a> · Local educational reference</p></aside></div></main><script type="module" src="./main.js"></script></body></html>

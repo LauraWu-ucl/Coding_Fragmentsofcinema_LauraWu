@@ -1,0 +1,51 @@
+[
+  {
+    "path": "production/Fragments_of_Cinema/01_Project_Code/hybrid_shell/static/translate/semantic.mjs",
+    "reference": "./chair-benchmark.mjs",
+    "status": "Requires server route/import-map or omitted historical asset; review",
+    "resolved_source": "production/Fragments_of_Cinema/10_Experiments/Semantic_Voxel_Chair/chair.mjs",
+    "explanation": "Mapped by existing Python server; preserve HTTP routes rather than opening module files directly"
+  },
+  {
+    "path": "production/Fragments_of_Cinema/01_Project_Code/hybrid_shell/static/world/assembly.mjs",
+    "reference": "./approved-assembly.mjs",
+    "status": "Requires server route/import-map or omitted historical asset; review",
+    "resolved_source": "production/Fragments_of_Cinema/10_Experiments/Cinematic_World_Generator/assembly.mjs",
+    "explanation": "Mapped by existing Python server; preserve HTTP routes rather than opening module files directly"
+  },
+  {
+    "path": "production/Fragments_of_Cinema/01_Project_Code/hybrid_shell/static/world/architectural-runtime.mjs",
+    "reference": "./controller.mjs",
+    "status": "Requires server route/import-map or omitted historical asset; review",
+    "resolved_source": "production/Fragments_of_Cinema/10_Experiments/Cinematic_Interior/controller.mjs",
+    "explanation": "Mapped by existing Python server; preserve HTTP routes rather than opening module files directly"
+  },
+  {
+    "path": "production/Fragments_of_Cinema/01_Project_Code/hybrid_shell/static/world/app.js",
+    "reference": "./controller.mjs",
+    "status": "Requires server route/import-map or omitted historical asset; review",
+    "resolved_source": "production/Fragments_of_Cinema/10_Experiments/Cinematic_Interior/controller.mjs",
+    "explanation": "Mapped by existing Python server; preserve HTTP routes rather than opening module files directly"
+  },
+  {
+    "path": "production/Fragments_of_Cinema/10_Experiments/Cinematic_World_Generator/app.js",
+    "reference": "./controller.mjs",
+    "status": "Requires server route/import-map or omitted historical asset; review",
+    "resolved_source": "production/Fragments_of_Cinema/10_Experiments/Cinematic_Interior/controller.mjs",
+    "explanation": "Mapped by existing Python server; preserve HTTP routes rather than opening module files directly"
+  },
+  {
+    "path": "production/Fragments_of_Cinema/10_Experiments/Voxel_Fragment/app.js",
+    "reference": "./vendor/three.module.js",
+    "status": "Requires server route/import-map or omitted historical asset; review",
+    "resolved_source": "research/original_development/Fragments_of_Cinema_Playable/dist/vendor/three.module.js",
+    "explanation": "Mapped by existing Python server; preserve HTTP routes rather than opening module files directly"
+  },
+  {
+    "path": "production/Fragments_of_Cinema/10_Experiments/Semantic_Voxel_Chair/app.js",
+    "reference": "./vendor/three.module.js",
+    "status": "Requires server route/import-map or omitted historical asset; review",
+    "resolved_source": "research/original_development/Fragments_of_Cinema_Playable/dist/vendor/three.module.js",
+    "explanation": "Mapped by existing Python server; preserve HTTP routes rather than opening module files directly"
+  }
+]

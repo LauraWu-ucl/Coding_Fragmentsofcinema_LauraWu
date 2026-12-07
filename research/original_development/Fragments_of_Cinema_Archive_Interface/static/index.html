@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fragments of Cinema · Archive</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><div class="mast"><span>RC11 · CINEMATIC ARCHIVE</span><span id="inventory">Loading archive</span></div>
+<h1>Fragments of Cinema</h1><p>Reconstructing Architecture Through Machine Interpretation</p></header>
+<main><aside class="filters" aria-label="Archive filters">
+<form id="filters"><label>Keywords<input id="keywords" name="q" type="search" placeholder="Film, place or frame ID" autocomplete="off"></label>
+<label>Place<select name="place" id="place"><option value="">All places</option></select></label>
+<label>Object<select name="object" id="object"><option value="">All objects</option></select></label>
+<label>People<select name="people" id="people"><option value="">All people records</option></select></label>
+<label>Faces<select name="face" id="face"><option value="">All face records</option></select></label>
+<label>Film title<select name="film" id="film"><option value="">All films</option></select></label>
+<div class="filter-actions"><button class="gold" type="submit">Search archive</button><button type="button" id="reset-filters">Reset</button></div></form>
+<p class="hint">Place tags record provider search matches. Object, people and face tags are currently unrecorded.</p>
+</aside>
+<section class="results" aria-label="Cinematic scenes"><div class="results-head"><h2 id="count" aria-live="polite">Loading scenes</h2><span id="page-info"></span></div>
+<p id="status" role="status"></p><div id="grid" class="grid" aria-busy="true"></div>
+<nav class="pagination" aria-label="Result pages"><button id="prev" disabled>Previous page</button><span id="pages"></span><button id="next" disabled>Next page</button></nav>
+</section>
+<aside id="detail" class="detail" aria-label="Scene details"><h2>Scene details</h2><p class="hint">Open a film still to inspect its source and provenance.</p></aside>
+</main>
+<section class="tray" aria-label="Selected scenes"><div class="tray-head"><div><strong id="selected-count">0 selected</strong><span class="hint"> · Saved in this browser</span></div><div class="tray-actions"><button id="clear">Clear selection</button><button id="export" class="gold" disabled>Export selection JSON</button></div></div>
+<div id="selection-list"></div><p id="export-status" role="status"></p></section>
+<dialog id="preview"><button id="close-preview" aria-label="Close image preview">Close</button><img id="large-image" alt=""><p id="preview-caption"></p></dialog>
+<script src="/static/app.js" defer></script></body></html>

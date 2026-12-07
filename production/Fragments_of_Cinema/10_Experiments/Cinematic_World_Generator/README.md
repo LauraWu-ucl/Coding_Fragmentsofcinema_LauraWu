@@ -1,0 +1,13 @@
+# Reusable cinematic worlds — standalone experiment
+
+Open http://127.0.0.1:8897/ and use Film world to switch between Belle de Jour and The Shining. Start from the canonical root with `python3 10_Experiments/Cinematic_World_Generator/server.py`.
+
+One `assemble(input)` planner serves both films. Presets select existing projects and film titles only; they do not define separate floorplans. Active confirmed Compose instances provide identity/order; saved Translate geometry supplies poses and dimensions, with Compose positions as a fallback. Uniform human-scale normalization, explicit aisle/overlap adjustments and fragment footprints determine enclosure size, room orientation, openings and landings. Reviewed stairs drive vertical circulation; otherwise an explicitly procedural stair is supplied. All source transforms and adjustment reasons are retained in the export.
+
+8896 is an approved **protected benchmark**. Its controller and style are served read-only, and `benchmark-lock.json` checks its source hashes. The same renderer/material roles, camera collision, movement, shadow lighting and voxel generators are reused. Architectural patches are automatically selected from each film's actual image and exposure-normalized; reviewed furniture colours and stair patches retain masked source pixels. No new inference, models, assets or dependencies.
+
+Belle de Jour uses two actual instances from project `fe711490-61ad-4a69-b0d9-0ce6b6ce236d`; The Shining uses the existing reviewed stair project `79d03b6b-6e69-4745-a02a-bba947474ed1`. Source data and 8890 are never written. Sources / rules shows cutouts, stable IDs, original/generated poses and procedural origins. Export generated world JSON preserves provenance and the generation record. Generate again reads the current saved inputs; it does not modify those inputs.
+
+Focused checks cover deterministic output, immutable input, stable/repeated IDs, changed pose → changed geometry and primary doorway/stair/landing routes. Runtime route checks reject blocked primary circulation. Browser review verified both worlds, gallery ascent/descent and connected rooms.
+
+Limits: a constrained two-room/upper-gallery planning grammar, not arbitrary architectural reconstruction. Upright floor placement and cardinal stairs may adapt original transforms; adjustments are recorded. Previous shared supports and connections remain referenced metadata rather than a fully solved imported graph. Source counts are intentionally small. No inter-film corridors or write-back integration. Local coursework rights only; do not publish restricted film images.

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Playable Staircase · Fragments of Cinema</title><link rel="stylesheet" href="./style.css"></head>
+<body><main>
+<!-- 场景、重建参数与原始影片证据保持在同一页面。 -->
+<!-- 独立品牌调整，不修改场景、行走和碰撞逻辑。 -->
+<header><div class="eyebrow">FRAGMENTS OF CINEMA <span>FRAGMENTS OF CINEMA / PLAYABLE STUDY</span></div><h1>The Overlook Staircase</h1><p>Walk a two-level architectural study built from a reviewed fragment of <i>The Shining</i>.</p></header>
+<div class="layout"><section aria-label="Playable architecture">
+<div id="viewport" tabindex="0" aria-label="3D viewport. Use WASD to walk and arrow keys to orbit.">
+<div class="hud"><strong id="level">Loading scene</strong><span id="position"></span></div><p id="error" role="alert" hidden></p>
+</div>
+<div class="toolbar"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Walk</span><span>Drag or <kbd>←</kbd><kbd>→</kbd> Orbit · Scroll Zoom</span><button id="reset">Reset view</button></div>
+<div class="walk" aria-label="On-screen movement"><button data-key="a" aria-label="Walk left">←</button><button data-key="w" aria-label="Walk forward">↑</button><button data-key="s" aria-label="Walk back">↓</button><button data-key="d" aria-label="Walk right">→</button></div>
+<div class="settings"><label>Voxel resolution<select id="resolution"><option value="8">8 steps · coarse</option><option value="12" selected>12 steps · medium</option><option value="20">20 steps · fine</option></select></label><label>Spatial density<select id="density"><option value="1">Sparse</option><option value="3" selected>Medium</option><option value="5">Dense</option></select></label><button id="export" disabled>Export OBJ</button></div>
+<div id="performance" role="status"></div>
+</section><aside aria-labelledby="source-heading"><div class="eyebrow">SOURCE INSPECTOR</div><h2 id="source-heading">The Shining</h2>
+<figure><img id="source-preview" src="./assets/source-still.jpg" alt="Original film still from The Shining"><figcaption id="stage-caption">Original film still</figcaption></figure>
+<div class="stages" aria-label="Source stages"><button data-stage="still" aria-pressed="true">Film still</button><button data-stage="mask" aria-pressed="false">SAM mask</button><button data-stage="cutout" aria-pressed="false">Cutout</button></div>
+<dl><dt>Source ID</dt><dd id="source-id"></dd><dt>Fragment</dt><dd id="fragment"></dd><dt>Transformation</dt><dd id="rule"></dd></dl>
+<button id="inspect-stair" disabled>Inspect staircase source</button><p id="inspection" role="status">Select a staircase tread in the scene to inspect its source.</p>
+<p class="credit">FilmGrab · Local educational reference</p></aside></div></main><script type="module" src="./main.js"></script></body></html>

@@ -1,0 +1,26 @@
+[
+  {
+    "snapshot_id": "94c7cfeea79cc5cf21706bf42a2aa7b0",
+    "canvas_id": "canvas:14837c3e-c09b-40d0-b912-7ba115b912ff",
+    "name": "Space 3",
+    "revision": 102,
+    "assembly_id": "architecture:ca1f60e2e17b07cc1b10",
+    "inventory_count": 9
+  },
+  {
+    "snapshot_id": "11b38561a65fe91018a17a84917c465c",
+    "canvas_id": "canvas:db76b1e8-9919-4776-ad19-c0a26de42a7e",
+    "name": "Space 2",
+    "revision": 102,
+    "assembly_id": "architecture:3418b0ed93ace05a2e74",
+    "inventory_count": 1
+  },
+  {
+    "snapshot_id": "70336d73d999f85de3613249b755c35f",
+    "canvas_id": "canvas:f086ed5e-88d6-4bf4-b769-7d699b6024ba",
+    "name": "Space 1",
+    "revision": 102,
+    "assembly_id": "architecture:f197bc9860709af357e2",
+    "inventory_count": 6
+  }
+]

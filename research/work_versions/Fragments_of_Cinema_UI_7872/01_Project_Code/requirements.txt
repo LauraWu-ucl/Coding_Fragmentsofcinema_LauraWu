@@ -1,0 +1,8 @@
+# 已在本机 Python 3.12 环境中使用的依赖。
+torch==2.14.1
+open_clip_torch==3.3.0
+gradio==6.31.0
+Pillow
+
+# 构件识别与蒙版推理使用已验证版本。
+ultralytics==8.4.183

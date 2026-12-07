@@ -1,0 +1,674 @@
+[
+  {
+    "fragment_id": "eeb8b8b8d215a9a7bb3f1b89",
+    "source_scene_id": "cinema:filmgrab:frame_0003",
+    "architectural_category": "staircase",
+    "base_size": [
+      167,
+      129
+    ],
+    "assets": {
+      "source": {
+        "url": "/fixtures/eeb8b8b8d215a9a7bb3f1b89/source.jpg",
+        "sha256": "698f5463d7d5d0f1d04ddcb604b01bbe2156acb266b1638710bbf13ccebf9693",
+        "size": [
+          768,
+          576
+        ],
+        "original_path": "02_Datasets/Cinematic_Frames/cinema_filmgrab_frame_0003_frame_0003.jpg"
+      },
+      "mask": {
+        "url": "/fixtures/eeb8b8b8d215a9a7bb3f1b89/mask.png",
+        "sha256": "a3b7c8a0d2b71f6b5696b00544072082f578b7df86e1b241dcfc9d71f41320cb",
+        "size": [
+          768,
+          576
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/eeb8b8b8d215a9a7bb3f1b89/mask.png"
+      },
+      "cutout": {
+        "url": "/fixtures/eeb8b8b8d215a9a7bb3f1b89/cutout.png",
+        "sha256": "2a1f01ec4272e27e2b5e4714a224c8fefed5b119db3a1b4585a7fb01f029e794",
+        "size": [
+          167,
+          129
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/eeb8b8b8d215a9a7bb3f1b89/cutout.png"
+      }
+    },
+    "source_derived": {
+      "image_id": "cinema:filmgrab:frame_0003",
+      "film_provenance": {
+        "image_id": "cinema:filmgrab:frame_0003",
+        "dataset": "cinema",
+        "filename": "cinema_filmgrab_frame_0003_frame_0003.jpg",
+        "path": "cinema_filmgrab_frame_0003_frame_0003.jpg",
+        "film_title": "The Shining",
+        "source": "https://film-grab.com/2010/07/09/the-shining/",
+        "source_url": "https://film-grab.com/wp-content/uploads/photo-gallery/03 (1163).jpg?bwg=1547470755",
+        "usage": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "spatial_category": "monumental hall",
+        "original_filename": "frame_0003.jpg",
+        "source_page": "https://film-grab.com/2010/07/09/the-shining/",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/03 (1163).jpg?bwg=1547470755",
+        "recorded_rights": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "api_rights_label": "",
+        "rights_status": "Course-only per existing note; do not redistribute",
+        "suggested_title_not_applied": "",
+        "title_evidence": "",
+        "source_checked_on": "2026-11-17"
+      },
+      "segmentation": {
+        "mask": "04_Model_Assets/Element_Cache/masks/eeb8b8b8d215a9a7bb3f1b89/mask.png",
+        "cutout": "04_Model_Assets/Element_Cache/masks/eeb8b8b8d215a9a7bb3f1b89/cutout.png",
+        "label": "staircase",
+        "prompt": [
+          309,
+          146,
+          475,
+          283
+        ],
+        "method": "Reviewed box → SAM",
+        "warning": "",
+        "source_size": [
+          768,
+          576
+        ],
+        "metrics": {
+          "coverage": 0.032255949797453706,
+          "fill": 0.700319018404908,
+          "source_edges": 0,
+          "valid": true
+        }
+      },
+      "review": {
+        "present": true,
+        "box": [
+          309,
+          146,
+          475,
+          283
+        ],
+        "mask_reviewed": true,
+        "note": "Assistant visually reviewed: central staircase with visible treads and rails in The Shining."
+      },
+      "mask_cache_id": "eeb8b8b8d215a9a7bb3f1b89"
+    }
+  },
+  {
+    "fragment_id": "fdcb065b5f4fa0726ac78d89",
+    "source_scene_id": "cinema:filmgrab:frame_0044",
+    "architectural_category": "doorway",
+    "base_size": [
+      130,
+      207
+    ],
+    "assets": {
+      "source": {
+        "url": "/fixtures/fdcb065b5f4fa0726ac78d89/source.jpg",
+        "sha256": "cbafdaf6ef1d33172be54bc80a486ecd6e595049935c3a9f5be850efc3615868",
+        "size": [
+          1280,
+          546
+        ],
+        "original_path": "02_Datasets/Cinematic_Frames/frame_0044.jpg"
+      },
+      "mask": {
+        "url": "/fixtures/fdcb065b5f4fa0726ac78d89/mask.png",
+        "sha256": "4b39e4f8a8b2be336f7246b4fce50dc21570d6950136647a513257d7b6dac749",
+        "size": [
+          1280,
+          546
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/fdcb065b5f4fa0726ac78d89/mask.png"
+      },
+      "cutout": {
+        "url": "/fixtures/fdcb065b5f4fa0726ac78d89/cutout.png",
+        "sha256": "fb4c5855573454ef0bc7a1232613b5f393264a7291bc310053700f86f1c59f3c",
+        "size": [
+          130,
+          207
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/fdcb065b5f4fa0726ac78d89/cutout.png"
+      }
+    },
+    "source_derived": {
+      "image_id": "cinema:filmgrab:frame_0044",
+      "film_provenance": {
+        "image_id": "cinema:filmgrab:frame_0044",
+        "dataset": "cinema",
+        "filename": "frame_0044.jpg",
+        "path": "frame_0044.jpg",
+        "film_title": "Suspiria",
+        "source": "https://film-grab.com/2013/03/12/suspiria/",
+        "source_url": "https://film-grab.com/wp-content/uploads/photo-gallery/04 (966).jpg?bwg=1547412305",
+        "usage": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "spatial_category": "courtyard and facade",
+        "original_filename": "frame_0044.jpg",
+        "source_page": "https://film-grab.com/2013/03/12/suspiria/",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/04 (966).jpg?bwg=1547412305",
+        "recorded_rights": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "api_rights_label": "",
+        "rights_status": "Course-only per existing note; do not redistribute",
+        "suggested_title_not_applied": "",
+        "title_evidence": "",
+        "source_checked_on": "2026-11-17"
+      },
+      "segmentation": {
+        "mask": "04_Model_Assets/Element_Cache/masks/fdcb065b5f4fa0726ac78d89/mask.png",
+        "cutout": "04_Model_Assets/Element_Cache/masks/fdcb065b5f4fa0726ac78d89/cutout.png",
+        "label": "doorway",
+        "prompt": [
+          745,
+          297,
+          906,
+          505
+        ],
+        "method": "Reviewed box → SAM",
+        "warning": "",
+        "source_size": [
+          1280,
+          546
+        ],
+        "metrics": {
+          "coverage": 0.02855425824175824,
+          "fill": 0.7802017358667604,
+          "source_edges": 0,
+          "valid": true
+        }
+      },
+      "review": {
+        "present": true,
+        "box": [
+          745,
+          297,
+          906,
+          505
+        ],
+        "mask_reviewed": true,
+        "note": "Assistant visually reviewed: framed entrance below the balcony."
+      },
+      "mask_cache_id": "fdcb065b5f4fa0726ac78d89"
+    }
+  },
+  {
+    "fragment_id": "ca71391a42e725d1c411cb0c",
+    "source_scene_id": "cinema:filmgrab:frame_0048",
+    "architectural_category": "corridor",
+    "base_size": [
+      425,
+      370
+    ],
+    "assets": {
+      "source": {
+        "url": "/fixtures/ca71391a42e725d1c411cb0c/source.jpg",
+        "sha256": "8826a89413db2f3162449bc02a0dcca2510800159a517d2476610ee700b0f30a",
+        "size": [
+          1280,
+          544
+        ],
+        "original_path": "02_Datasets/Cinematic_Frames/frame_0048.jpg"
+      },
+      "mask": {
+        "url": "/fixtures/ca71391a42e725d1c411cb0c/mask.png",
+        "sha256": "f2bb34f75764eb878613a54201d0ff2364abaacb25347b34fa9f3db1232d7b17",
+        "size": [
+          1280,
+          544
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/ca71391a42e725d1c411cb0c/mask.png"
+      },
+      "cutout": {
+        "url": "/fixtures/ca71391a42e725d1c411cb0c/cutout.png",
+        "sha256": "c9d09fd73294884621ef8efb23705f11223302eab0df51e0f76f00826fbd611f",
+        "size": [
+          425,
+          370
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/ca71391a42e725d1c411cb0c/cutout.png"
+      }
+    },
+    "source_derived": {
+      "image_id": "cinema:filmgrab:frame_0048",
+      "film_provenance": {
+        "image_id": "cinema:filmgrab:frame_0048",
+        "dataset": "cinema",
+        "filename": "frame_0048.jpg",
+        "path": "frame_0048.jpg",
+        "film_title": "Last Year at Marienbad",
+        "source": "https://film-grab.com/2021/05/05/last-year-at-marienbad/",
+        "source_url": "https://film-grab.com/wp-content/uploads/photo-gallery/Last_Year_At_Marienbad_003.jpg?bwg=1618571086",
+        "usage": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "spatial_category": "deep corridor",
+        "original_filename": "frame_0048.jpg",
+        "source_page": "https://film-grab.com/2021/05/05/last-year-at-marienbad/",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/Last_Year_At_Marienbad_003.jpg?bwg=1618571086",
+        "recorded_rights": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "api_rights_label": "",
+        "rights_status": "Course-only per existing note; do not redistribute",
+        "suggested_title_not_applied": "",
+        "title_evidence": "",
+        "source_checked_on": "2026-11-17"
+      },
+      "segmentation": {
+        "mask": "04_Model_Assets/Element_Cache/masks/ca71391a42e725d1c411cb0c/mask.png",
+        "cutout": "04_Model_Assets/Element_Cache/masks/ca71391a42e725d1c411cb0c/cutout.png",
+        "label": "corridor",
+        "prompt": [
+          478,
+          137,
+          863,
+          497
+        ],
+        "method": "Reviewed box → SAM",
+        "warning": "",
+        "source_size": [
+          1280,
+          544
+        ],
+        "metrics": {
+          "coverage": 0.11328412224264706,
+          "fill": 0.5119348935010319,
+          "source_edges": 0,
+          "valid": true
+        }
+      },
+      "review": {
+        "present": true,
+        "box": [
+          478,
+          137,
+          863,
+          497
+        ],
+        "mask_reviewed": true,
+        "note": "Assistant visually reviewed: continuous axial interior passage between bays."
+      },
+      "mask_cache_id": "ca71391a42e725d1c411cb0c"
+    }
+  },
+  {
+    "fragment_id": "ffe42ee79ff3c21f4f803fd3",
+    "source_scene_id": "cinema:filmgrab:frame_0008",
+    "architectural_category": "corridor",
+    "base_size": [
+      682,
+      442
+    ],
+    "assets": {
+      "source": {
+        "url": "/fixtures/ffe42ee79ff3c21f4f803fd3/source.jpg",
+        "sha256": "49db468eaebaa5a6c2a9b35067a83227ae887c6087fb40572e4c0299508e4fc9",
+        "size": [
+          1920,
+          1080
+        ],
+        "original_path": "02_Datasets/Cinematic_Frames/cinema_filmgrab_frame_0008_frame_0008.jpg"
+      },
+      "mask": {
+        "url": "/fixtures/ffe42ee79ff3c21f4f803fd3/mask.png",
+        "sha256": "eb15fa1a96c1fcaf7f818b995aa944c8ec7021b1c3bc52073f529775bc9b5d03",
+        "size": [
+          1280,
+          720
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/ffe42ee79ff3c21f4f803fd3/mask.png"
+      },
+      "cutout": {
+        "url": "/fixtures/ffe42ee79ff3c21f4f803fd3/cutout.png",
+        "sha256": "04345dd973f80cb36714e53e9cb681962834afdceb3a01dd0502d0c303d3b238",
+        "size": [
+          682,
+          442
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/ffe42ee79ff3c21f4f803fd3/cutout.png"
+      }
+    },
+    "source_derived": {
+      "image_id": "cinema:filmgrab:frame_0008",
+      "film_provenance": {
+        "image_id": "cinema:filmgrab:frame_0008",
+        "dataset": "cinema",
+        "filename": "cinema_filmgrab_frame_0008_frame_0008.jpg",
+        "path": "cinema_filmgrab_frame_0008_frame_0008.jpg",
+        "film_title": "Playtime",
+        "source": "https://film-grab.com/2023/02/01/playtime/",
+        "source_url": "https://film-grab.com/wp-content/uploads/photo-gallery/Play_Time_03.jpg?bwg=1664197279",
+        "usage": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "spatial_category": "glazed threshold",
+        "original_filename": "frame_0008.jpg",
+        "source_page": "https://film-grab.com/2023/02/01/playtime/",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/Play_Time_03.jpg?bwg=1664197279",
+        "recorded_rights": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "api_rights_label": "",
+        "rights_status": "Course-only per existing note; do not redistribute",
+        "suggested_title_not_applied": "",
+        "title_evidence": "",
+        "source_checked_on": "2026-11-17"
+      },
+      "segmentation": {
+        "mask": "04_Model_Assets/Element_Cache/masks/ffe42ee79ff3c21f4f803fd3/mask.png",
+        "cutout": "04_Model_Assets/Element_Cache/masks/ffe42ee79ff3c21f4f803fd3/cutout.png",
+        "label": "corridor",
+        "prompt": [
+          0,
+          290,
+          682,
+          716
+        ],
+        "method": "Reviewed box → SAM",
+        "warning": "",
+        "source_size": [
+          1280,
+          720
+        ],
+        "metrics": {
+          "coverage": 0.10199110243055555,
+          "fill": 0.3141544117647059,
+          "source_edges": 2,
+          "valid": true
+        }
+      },
+      "review": {
+        "present": true,
+        "box": [
+          0,
+          290,
+          682,
+          716
+        ],
+        "mask_reviewed": true,
+        "note": "Assistant visually reviewed: glazed linear walkway with a clearly receding floor edge."
+      },
+      "mask_cache_id": "ffe42ee79ff3c21f4f803fd3"
+    }
+  },
+  {
+    "fragment_id": "43937ff9bda94ba4386445a8",
+    "source_scene_id": "cinema:filmgrab:frame_0035",
+    "architectural_category": "corridor",
+    "base_size": [
+      364,
+      536
+    ],
+    "assets": {
+      "source": {
+        "url": "/fixtures/43937ff9bda94ba4386445a8/source.jpg",
+        "sha256": "e13d4b802e7a9bd9d8fb5d73b8a2859714699104ca4935026627308fe2ab93e4",
+        "size": [
+          1920,
+          804
+        ],
+        "original_path": "02_Datasets/Cinematic_Frames/frame_0035.jpg"
+      },
+      "mask": {
+        "url": "/fixtures/43937ff9bda94ba4386445a8/mask.png",
+        "sha256": "ad3f2c655e47ea7a79f8300e8fa1b905224932efc6a50218243f43a7a4da0c56",
+        "size": [
+          1280,
+          536
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/43937ff9bda94ba4386445a8/mask.png"
+      },
+      "cutout": {
+        "url": "/fixtures/43937ff9bda94ba4386445a8/cutout.png",
+        "sha256": "b21de873975d493c7aa651e5d8591f3bcd9704d5c1cace6e17cc035047439215",
+        "size": [
+          364,
+          536
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/43937ff9bda94ba4386445a8/cutout.png"
+      }
+    },
+    "source_derived": {
+      "image_id": "cinema:filmgrab:frame_0035",
+      "film_provenance": {
+        "image_id": "cinema:filmgrab:frame_0035",
+        "dataset": "cinema",
+        "filename": "frame_0035.jpg",
+        "path": "frame_0035.jpg",
+        "film_title": "Parasite",
+        "source": "https://film-grab.com/2024/02/05/parasite/",
+        "source_url": "https://film-grab.com/wp-content/uploads/photo-gallery/Parasite_05.jpg?bwg=1699894053",
+        "usage": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "spatial_category": "narrow passage",
+        "original_filename": "frame_0035.jpg",
+        "source_page": "https://film-grab.com/2024/02/05/parasite/",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/Parasite_05.jpg?bwg=1699894053",
+        "recorded_rights": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "api_rights_label": "",
+        "rights_status": "Course-only per existing note; do not redistribute",
+        "suggested_title_not_applied": "",
+        "title_evidence": "",
+        "source_checked_on": "2026-11-17"
+      },
+      "segmentation": {
+        "mask": "04_Model_Assets/Element_Cache/masks/43937ff9bda94ba4386445a8/mask.png",
+        "cutout": "04_Model_Assets/Element_Cache/masks/43937ff9bda94ba4386445a8/cutout.png",
+        "label": "corridor",
+        "prompt": [
+          152,
+          45,
+          530,
+          533
+        ],
+        "method": "Reviewed box → SAM",
+        "warning": "",
+        "source_size": [
+          1280,
+          536
+        ],
+        "metrics": {
+          "coverage": 0.1303769239738806,
+          "fill": 0.4635623963515755,
+          "source_edges": 2,
+          "valid": true
+        }
+      },
+      "review": {
+        "present": true,
+        "box": [
+          152,
+          45,
+          530,
+          533
+        ],
+        "mask_reviewed": true,
+        "note": "Assistant visually reviewed: narrow alley bounded by parallel built edges."
+      },
+      "mask_cache_id": "43937ff9bda94ba4386445a8"
+    }
+  },
+  {
+    "fragment_id": "bc3101f7f3587d38003c2a2c",
+    "source_scene_id": "cinema:filmgrab:frame_0046",
+    "architectural_category": "column",
+    "base_size": [
+      199,
+      544
+    ],
+    "assets": {
+      "source": {
+        "url": "/fixtures/bc3101f7f3587d38003c2a2c/source.jpg",
+        "sha256": "0640f24b9d28236f9a23c4babd4af0354f0fde95849a4db1b73ad8bb8cd198a5",
+        "size": [
+          1280,
+          544
+        ],
+        "original_path": "02_Datasets/Cinematic_Frames/frame_0046.jpg"
+      },
+      "mask": {
+        "url": "/fixtures/bc3101f7f3587d38003c2a2c/mask.png",
+        "sha256": "06e64f7fdac05aba04c6461ae53fb07baee9ae25d9e68c3b958768089271c2c1",
+        "size": [
+          1280,
+          544
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/bc3101f7f3587d38003c2a2c/mask.png"
+      },
+      "cutout": {
+        "url": "/fixtures/bc3101f7f3587d38003c2a2c/cutout.png",
+        "sha256": "d5e79b2d5c932dabc18a1204134202c40581a5bb81347fd51ecfdddad8d54487",
+        "size": [
+          199,
+          544
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/bc3101f7f3587d38003c2a2c/cutout.png"
+      }
+    },
+    "source_derived": {
+      "image_id": "cinema:filmgrab:frame_0046",
+      "film_provenance": {
+        "image_id": "cinema:filmgrab:frame_0046",
+        "dataset": "cinema",
+        "filename": "frame_0046.jpg",
+        "path": "frame_0046.jpg",
+        "film_title": "Last Year at Marienbad",
+        "source": "https://film-grab.com/2021/05/05/last-year-at-marienbad/",
+        "source_url": "https://film-grab.com/wp-content/uploads/photo-gallery/Last_Year_At_Marienbad_001.jpg?bwg=1618571086",
+        "usage": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "spatial_category": "columns and vaults",
+        "original_filename": "frame_0046.jpg",
+        "source_page": "https://film-grab.com/2021/05/05/last-year-at-marienbad/",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/Last_Year_At_Marienbad_001.jpg?bwg=1618571086",
+        "recorded_rights": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "api_rights_label": "",
+        "rights_status": "Course-only per existing note; do not redistribute",
+        "suggested_title_not_applied": "",
+        "title_evidence": "",
+        "source_checked_on": "2026-11-17"
+      },
+      "segmentation": {
+        "mask": "04_Model_Assets/Element_Cache/masks/bc3101f7f3587d38003c2a2c/mask.png",
+        "cutout": "04_Model_Assets/Element_Cache/masks/bc3101f7f3587d38003c2a2c/cutout.png",
+        "label": "column",
+        "prompt": [
+          376,
+          0,
+          546,
+          542
+        ],
+        "method": "Reviewed box → SAM",
+        "warning": "",
+        "source_size": [
+          1280,
+          544
+        ],
+        "metrics": {
+          "coverage": 0.11430089613970588,
+          "fill": 0.7516645417197904,
+          "source_edges": 2,
+          "valid": true
+        }
+      },
+      "review": {
+        "present": true,
+        "box": [
+          376,
+          0,
+          546,
+          542
+        ],
+        "mask_reviewed": true,
+        "note": "Assistant visually reviewed: prominent classical column shaft."
+      },
+      "mask_cache_id": "bc3101f7f3587d38003c2a2c"
+    }
+  },
+  {
+    "fragment_id": "f82404c5c01d7f2aa8e4854b",
+    "source_scene_id": "cinema:filmgrab:frame_0023",
+    "architectural_category": "column",
+    "base_size": [
+      86,
+      334
+    ],
+    "assets": {
+      "source": {
+        "url": "/fixtures/f82404c5c01d7f2aa8e4854b/source.jpg",
+        "sha256": "738e2a852425909bd9cebd7baefa160134180ac74e7cbc148470a5551ddd0087",
+        "size": [
+          1024,
+          427
+        ],
+        "original_path": "02_Datasets/Cinematic_Frames/cinema_filmgrab_frame_0023_frame_0023.jpg"
+      },
+      "mask": {
+        "url": "/fixtures/f82404c5c01d7f2aa8e4854b/mask.png",
+        "sha256": "0bba21a266856192ff52dc0544fa92b75a700cd69893b1acbc76e4565f569d42",
+        "size": [
+          1024,
+          427
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/f82404c5c01d7f2aa8e4854b/mask.png"
+      },
+      "cutout": {
+        "url": "/fixtures/f82404c5c01d7f2aa8e4854b/cutout.png",
+        "sha256": "8b8579a0489e004b9a62329dde1764ae76b3a5f20f00864ab7ca1cc885858b45",
+        "size": [
+          86,
+          334
+        ],
+        "original_path": "04_Model_Assets/Element_Cache/masks/f82404c5c01d7f2aa8e4854b/cutout.png"
+      }
+    },
+    "source_derived": {
+      "image_id": "cinema:filmgrab:frame_0023",
+      "film_provenance": {
+        "image_id": "cinema:filmgrab:frame_0023",
+        "dataset": "cinema",
+        "filename": "cinema_filmgrab_frame_0023_frame_0023.jpg",
+        "path": "cinema_filmgrab_frame_0023_frame_0023.jpg",
+        "film_title": "Blade Runner",
+        "source": "https://film-grab.com/2010/06/23/blade-runner/",
+        "source_url": "https://film-grab.com/wp-content/uploads/photo-gallery/03 (156).jpg?bwg=1547150846",
+        "usage": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "spatial_category": "axial interior",
+        "original_filename": "frame_0023.jpg",
+        "source_page": "https://film-grab.com/2010/06/23/blade-runner/",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/03 (156).jpg?bwg=1547150846",
+        "recorded_rights": "FilmGrab image; course-only educational reference use, as approved by instructor. Do not redistribute or use commercially.",
+        "api_rights_label": "",
+        "rights_status": "Course-only per existing note; do not redistribute",
+        "suggested_title_not_applied": "",
+        "title_evidence": "",
+        "source_checked_on": "2026-11-17"
+      },
+      "segmentation": {
+        "mask": "04_Model_Assets/Element_Cache/masks/f82404c5c01d7f2aa8e4854b/mask.png",
+        "cutout": "04_Model_Assets/Element_Cache/masks/f82404c5c01d7f2aa8e4854b/cutout.png",
+        "label": "column",
+        "prompt": [
+          675,
+          3,
+          768,
+          328
+        ],
+        "method": "Reviewed box → SAM",
+        "warning": "",
+        "source_size": [
+          1024,
+          427
+        ],
+        "metrics": {
+          "coverage": 0.04940674399882904,
+          "fill": 0.7935277696150456,
+          "source_edges": 1,
+          "valid": true
+        }
+      },
+      "review": {
+        "present": true,
+        "box": [
+          675,
+          3,
+          768,
+          328
+        ],
+        "mask_reviewed": true,
+        "note": "Assistant visually reviewed: column on the right of the central opening."
+      },
+      "mask_cache_id": "f82404c5c01d7f2aa8e4854b"
+    }
+  }
+]
